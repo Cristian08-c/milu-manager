@@ -1,5 +1,7 @@
 # Milú Manager
 
+![Milú Manager — presentación del proyecto](assets/portada.svg)
+
 **Sistema de escritorio para la gestión de pedidos, producción y finanzas de pequeños negocios de repostería.**
 
 `v1.0.0` · `Windows` · `Local-first` · `Caso de estudio de portafolio`
@@ -18,6 +20,14 @@ Una pequeña empresa necesita controlar sus pedidos, calcular costos de elaborac
 | Pagos | Anticipos, abonos parciales, saldos pendientes y registro de devoluciones. |
 | Finanzas | Indicadores, utilidad de pedidos entregados, flujo de caja e informes exportables a XLSX. |
 | Ajustes | Personalización visual, temas claro y oscuro, métodos de pago y respaldos. |
+
+## Demostración visual
+
+![Recorrido visual por seis pantallas de Milú Manager](assets/recorrido.gif)
+
+Evidencias de desarrollo con datos ficticios (fases 3A–3C), recortadas para excluir la identidad visual comercial. El GIF es una secuencia de capturas reales, no una grabación de interacción.
+
+[Ver galería completa de capturas](docs/galeria.md)
 
 ## Tecnologías
 
