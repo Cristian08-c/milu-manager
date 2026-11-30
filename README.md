@@ -74,9 +74,12 @@ La documentación de mantenimiento de la versión 1.0.0 registra **136 pruebas d
 - [Arquitectura y decisiones de ingeniería](docs/arquitectura.md)
 - [Modelo de datos conceptual](docs/modelo-de-datos.md)
 
-## Autor
+## Equipo del proyecto
 
-Desarrollado por [Cristian08-c](https://github.com/Cristian08-c) como proyecto de desarrollo de software orientado a una necesidad empresarial real.
+Proyecto de desarrollo de software orientado a una necesidad empresarial real.
+
+- **Desarrollador principal:** [Cristian08-c](https://github.com/Cristian08-c).
+- **Colaborador:** Juank.
 
 ## Alcance de este repositorio
 
