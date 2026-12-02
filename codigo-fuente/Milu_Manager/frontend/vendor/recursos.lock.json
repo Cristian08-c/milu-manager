@@ -1,0 +1,10 @@
+{
+  "origen": "Mozilla Firefox 161.0, browser/omni.ja, devtools/client/shared/vendor",
+  "react": "16.8.6",
+  "react-dom": "16.8.6",
+  "typescript": "6.0.3",
+  "sha256": {
+    "react-dom.js": "b335f71a94c6ce7cde50bac533fa93af70a2cc8ac06b1acbce4d4091e8ba0caf",
+    "react.js": "3d4482e396bcf3aa527eff604dc3a1988f60357899c1a9ce071d61f11ca4d911"
+  }
+}

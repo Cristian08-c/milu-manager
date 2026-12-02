@@ -1,0 +1,4 @@
+Borrador de pedido mixto guardado.
+Respuesta de alta perdida tras commit con anticipo.
+Edición desde ficha y cancelación con devolución confirmada de $40.000 verificadas.
+Alta única tras reinicio, dos productos con toppings, anticipo, dos abonos, entrega con saldo, fichas en COP y dos temas verificados.

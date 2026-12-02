@@ -1,0 +1,49 @@
+TERCERA AUDITORÍA — CONTROL DE CAMBIOS
+Base: La_Magia_de_Milu_Paquete_Auditoria_2.zip (intacto).
+
+CAMBIOS
+1. ConfirmarCambio identifica la operación, registra el intento de guardar y marca
+   confirmación únicamente después del retorno de ThisWorkbook.Save. EjecutarMilu
+   distingue validación fallida, recuperación de transacción y fallo posterior a
+   guardado confirmado. Si falla la limpieza, no repite ni revierte el registro
+   confirmado: informa la referencia y bloquea más operaciones hasta reapertura.
+2. RevertirCambio comprueba eliminación de filas mediante conteo y restauración de
+   fórmulas/valores mediante comparación. Detiene recuperación si una entrada falla,
+   conserva el diario completo y no lo reintenta automáticamente. Verifica retorno
+   sin error de informes, listas y protección (no equivalencia semántica completa).
+   Si Save llegó a intentarse, no presume que el disco está intacto. Informa el error
+   original y los secundarios; bloquea acciones y guardado manual si hay duda.
+3. FirmaEdicion compara contenido con una base de campos editables tras apertura,
+   limpieza o carga de registro. Selecciones de consulta quedan excluidas; presencia
+   de líneas, ingredientes y toppings añadidos sigue detectándose. Antes de cerrar,
+   los borradores reales generan aviso. No se cambia la conducta previa de cargar
+   otro registro explícitamente (la carga puede reemplazar edición no guardada).
+4. Workbook_BeforeSave y BeforeClose gestionan bloqueo de seguridad con eventos
+   habilitados. Cierre sin guardar solo tras consentimiento explícito. No se añade
+   persistencia externa del diario ni recuperación contra pérdida de energía.
+5. Se conserva la regla de devolución por método original. Sin cambios de negocio,
+   diseño, hojas, fórmulas, precios, datos históricos ni compatibilidad de toppings.
+
+VERIFICACIONES REALIZADAS
+- XLSX idéntico byte a byte al contenido de Auditoría 2, renombrado únicamente.
+- Integridad CRC del XLSX y parseo de sus partes XML/RELS. 28 hojas, 15 tablas,
+  5 gráficos. El módulo de informes se conserva byte a byte.
+- Cinco .bas y ThisWorkbook presentes; lectura CP1252, Option Explicit, conteo
+  estático de declaraciones/cierres Sub y Function, longitud de líneas.
+- Conservados los 36 casos originales y añadidos 37 a 47 (47 en total).
+- No se ejecutó Microsoft Excel ni se compiló VBA. El control estático no es un
+  compilador. No se ejecutaron los casos de aceptación, ni se validó físicamente
+  el guardado/rollback, botones, macros, eventos o recuperación ante fallas reales.
+
+PENDIENTES
+Compilar, ejecutar los 47 casos en Excel Windows, corregir hallazgos y producir
+un XLSM integrado. El bloqueo es de sesión y depende de VBA/eventos activos;
+si se reinicia el proyecto, Excel se cierra forzosamente o falla el sistema de
+archivos, no garantiza recuperación. Usar respaldos. No se entrega a terceros
+como producto terminado. No se han inventado datos de costos ni precios.
+
+SHA256 del XLSX (idéntico al de Auditoría 2): f02dec38f3d84ab7678f3d8b8d133af0a63c760fe3cdd7d0d59f67f6ea5e578c
+
+
+EDICIÓN 4: navegación centralizada. Se añade Inicio (29 hojas totales); 22 originales operativas más Inicio permanecen técnicamente visibles, con barra de pestañas oculta. Se preservan las seis hojas ocultas, las 15 tablas y los cinco gráficos. Se añade retorno desde las pantallas operativas y se ajustan los eventos de instalación/apertura. No se modifica la lógica de negocio. Pruebas 48–53 documentadas, no ejecutadas en Microsoft Excel.
+Verificación estática: 13 fórmulas originales y cachés idénticos; partes de tablas, dibujos y gráficos idénticas byte a byte; protecciones, validaciones y referencias de tablas originales conservadas; enlaces a hojas operativas visibles verificados.

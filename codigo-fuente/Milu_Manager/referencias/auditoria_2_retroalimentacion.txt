@@ -1,0 +1,240 @@
+Esta corrección sí atiende los tres puntos principales que había señalado en la revisión anterior: el costo histórico de los toppings, la utilidad realizada y los nombres históricos de los productos en los gráficos. También se amplió el plan de pruebas de 25 a 36 escenarios.
+
+Hay un cambio adicional importante: ahora se establece un costo universal obligatorio para cada topping y se permite sobrescribirlo por producto. Es una simplificación razonable, siempre que se mantenga clara la diferencia entre un topping sin configurar y uno que tiene un costo especial.
+
+Voy a distinguir los problemas de código que puedo identificar estáticamente de aquellos que requieren ejecutar el archivo en Excel; no daré por probadas las macros solo porque el código parezca correcto.
+1. Correcciones anteriores: verificadas
+Corregidas en el código
+Problema anterior	Resultado
+Gráficos utilizaban el nombre actual del catálogo	Ahora utilizan Producto histórico del detalle
+Utilidad estimada confundida con realizada en resumen	Ahora solo se reconoce si está entregado y tiene fecha real
+Toppings sin costo configurado	No se ofrecen
+Toppings con costo universal	Se pueden utilizar sin registrar cada compatibilidad
+Costo especial por producto	Sobrescribe el universal
+Excepción vacía	Hereda el costo universal
+Topping bloqueado para un producto	Se rechaza
+Topping desactivado globalmente	Se filtra mediante la validación de disponibilidad
+Cancelación confundida con pago	Se mantienen estados independientes
+
+La lógica de precios también sigue siendo coherente con lo aprobado:
+\[
+P=(C_b+C_t)(1+m)
+\]
+
+Para precio manual:
+\[
+P=P_m+C_t(1+m)
+\]
+
+Esto evita aplicar dos veces el recargo sobre el precio manual.
+2. Problemas que todavía encontré
+Estos son los puntos que considero más importantes de esta nueva auditoría.
+1. El guardado se confirma antes de limpiar el formulario
+Prioridad alta
+En mdlMiluPedidos.bas, procedimiento GuardarPedido, el orden actual es:
+ConfirmarCambio
+LimpiarPedido
+MsgBox "Pedido guardado " & codigo, vbInformation
+
+
+El problema es que ConfirmarCambio ya ejecutó ThisWorkbook.Save y eliminó el registro interno de cambios pendientes.
+
+Después intenta limpiar el formulario.
+
+¿Qué pasa si LimpiarPedido produce un error?
+- El pedido ya quedó guardado.
+- El usuario recibe un mensaje de error.
+- El procedimiento de reversión ya no tiene cambios registrados que revertir.
+- El usuario podría intentar guardar nuevamente y duplicar el pedido.
+Esto no significa que vaya a ocurrir necesariamente, pero es un riesgo real.
+
+Corrección recomendada: separar claramente el resultado de la transacción y la limpieza posterior. Si el pedido ya se guardó, un error al limpiar debe informar que el pedido quedó registrado, no presentar la operación completa como fallida.
+
+El mismo patrón aparece en otras operaciones, como guardar variantes y abonos.
+2. La reversión de errores es demasiado silenciosa
+Prioridad alta
+En mdlMiluDatos.bas, RevertirCambio comienza con:
+On Error Resume Next
+
+
+Esto hace que los errores durante la restauración se ignoren.
+
+Después se ejecutan operaciones como:
+Set cambios = Nothing
+ActualizarInformes
+RefrescarListas
+ProtegerMilu True
+
+
+El inconveniente es que el sistema puede intentar revertir una operación, fallar parcialmente y continuar como si todo hubiera quedado restaurado.
+
+Incluso puede descartar el registro interno de cambios aunque la reversión no haya sido completa.
+
+Mi recomendación:
+- Registrar si cada restauración tuvo éxito.
+- No descartar el registro de cambios si hubo una restauración fallida.
+- Mostrar un mensaje específico si no se pudo garantizar la reversión.
+- No afirmar que la operación quedó intacta cuando solo se pudo realizar una recuperación parcial.
+Este punto es especialmente importante para las pruebas 16, 23 y 35.
+3. El aviso de borradores puede aparecer al consultar o seleccionar registros
+Prioridad media
+Encontré un detalle en mdlMiluInterfaz.bas.
+
+La función MarcarEdicion considera que ciertos campos representan cambios pendientes.
+
+Por ejemplo:
+Case "F Pedido": campos = "B8:B11,B13:B16,B19:B20"
+Case "F Abono": campos = "B8,B14:B15"
+Case "F Costos": campos = "B8:B10,B12:B15,B17:B23"
+
+
+El problema es que algunos de esos campos también se utilizan para seleccionar registros o consultar información.
+
+Por ejemplo:
+- Seleccionar un producto en F Pedido puede marcar el formulario como pendiente.
+- Seleccionar una variante puede provocar lo mismo.
+- Seleccionar un pedido en F Abono para consultar su historial también puede marcarlo.
+Por tanto, puedes abrir el formulario, consultar algo sin modificarlo y recibir un aviso de borrador al cerrar.
+
+Esto contradice parcialmente la intención de la prueba 34.
+
+Corrección recomendada: distinguir entre selección, consulta y modificación real. No marcar como pendiente una simple selección que únicamente actualiza una vista previa.
+4. La devolución por el método original sigue siendo una suposición
+Decisión de negocio
+El sistema devuelve cada abono utilizando el método de pago original.
+
+Esto está documentado y no lo considero un error de programación, porque ya fue una decisión contemplada en las reglas actuales.
+
+Pero conviene recordar que Excel no ejecuta la transferencia: la encargada debe realizarla realmente.
+
+Si un cliente paga por Nequi y recibe la devolución en efectivo, el registro no representará correctamente el movimiento.
+
+Si el negocio siempre devuelve por el mismo método, no hay problema. De lo contrario, habría que modificar esta regla antes de producción.
+3. Revisión de los informes
+Esta parte mejoró bastante.
+Lógica más consistente
+Ahora se distinguen correctamente:
+Informe	Fecha utilizada
+Resumen de pedidos	Entrega programada
+Ventas	Entrega real
+Utilidad realizada	Entrega real
+Caja	Fecha del pago o devolución
+Detalle mensual	Entrega programada
+
+También comprobé que:
+- Las ventas se generan únicamente para pedidos entregados.
+- Los cancelados no generan ventas.
+- Las devoluciones aparecen como movimientos negativos.
+- Los gráficos de productos utilizan nombres históricos.
+- La utilidad de los pedidos pendientes no se presenta como realizada.
+Hay una particularidad: en el detalle mensual de pedidos cancelados, el precio unitario histórico continúa visible, aunque subtotal, costo y utilidad se muestran en cero. Me parece aceptable porque permite consultar el precio original, pero convendría identificarlo visualmente como histórico para evitar confusiones.
+4. Estado general de la entrega
+Resultado de la auditoría estática
+28
+Hojas revisadas estructuralmente
+
+15
+Tablas Excel
+
+5
+Gráficos
+
+36
+Pruebas de aceptación documentadas
+
+
+
+Estado de los componentes
+Componente	Resultado
+Estructura del libro	Correcta
+Reglas de precios	Coherentes
+Compatibilidad de toppings	Corregida
+Datos históricos	Bien planteados
+Informes	Mejorados
+Guardado y reversión	Requieren ajustes
+Avisos de borradores	Requieren ajustes
+Compilación VBA	Pendiente
+Pruebas reales en Excel	Pendientes
+
+
+El paquete sigue siendo un .xlsx acompañado de cinco módulos .bas y el código de ThisWorkbook.txt. No es todavía el .xlsm integrado.
+5. Mi veredicto y qué haría ahora
+Esta versión está más cerca de ser la definitiva. No veo motivos para cambiar nuevamente su arquitectura ni su diseño.
+
+Haría una última corrección enfocada exclusivamente en:
+1. Separar el guardado confirmado de la limpieza del formulario.
+2. Fortalecer la reversión y evitar que falle silenciosamente.
+3. Corregir los falsos avisos de borradores al consultar o seleccionar registros.
+4. Ejecutar las 36 pruebas de aceptación en Excel de escritorio Windows.
+5. Integrar el resultado en un único .xlsm.
+No añadiría nuevas funcionalidades.
+Prompt para la siguiente corrección
+Si vas a pasarle esta revisión al agente que está desarrollando el archivo, utilizaría este encargo:
+Última revisión técnica — La Magia de Milú
+Realiza una corrección puntual sobre la versión La_Magia_de_Milu_Auditoria_2.xlsx y sus módulos VBA. No rediseñes el libro, no cambies la arquitectura ni añadas funcionalidades.
+1. Guardado y limpieza posterior
+Revisa GuardarPedido, GuardarVariante, GuardarAbono, GuardarEstado, GuardarCatalogo y GuardarCompat.
+
+Actualmente ConfirmarCambio guarda el libro y elimina el registro de cambios antes de que algunos procedimientos limpien sus formularios.
+
+Evita que un fallo de limpieza posterior haga parecer que una operación ya confirmada no se guardó. El usuario debe recibir mensajes que distingan claramente entre:
+- Operación no guardada.
+- Operación guardada correctamente.
+- Operación guardada, pero con fallo al limpiar o actualizar la interfaz.
+Evita que un usuario repita una operación que ya quedó confirmada por creer que falló.
+2. Reversión de operaciones
+Revisa RevertirCambio en mdlMiluDatos.bas.
+
+No ignores silenciosamente los errores durante la restauración. Implementa una recuperación verificable:
+- Comprueba la restauración de filas y rangos.
+- No descartes el registro de cambios si la reversión no terminó correctamente.
+- Informa explícitamente si la recuperación fue parcial o no pudo garantizarse.
+- Comprueba que los informes y listas se reconstruyan después de revertir.
+- Evita que un error secundario oculte el error original.
+No afirmes que existe rollback garantizado sin pruebas.
+3. Detección de borradores
+Revisa MarcarEdicion, CambioFormulario y HayBorradores.
+
+Seleccionar un registro para consultar información, cargarlo o actualizar una vista previa no debe generar un aviso de cambios pendientes si no se modificó ningún dato.
+
+Revisa especialmente:
+- Selección de producto y variante en F Pedido.
+- Selección de pedidos en F Abono.
+- Selección de variantes en F Costos.
+- Consulta de compatibilidades y catálogos.
+Conserva el aviso cuando sí existan modificaciones reales que todavía no se hayan registrado.
+
+No elimines el aviso para operaciones realmente pendientes.
+4. Pruebas obligatorias
+Actualiza las pruebas de aceptación e incorpora escenarios para:
+- Error después de guardar correctamente y durante la limpieza del formulario.
+- Error durante la restauración de una fila.
+- Error durante la reconstrucción de informes.
+- Consulta de un pedido sin modificaciones y cierre.
+- Selección de producto y variante sin guardar y cierre.
+- Registro de un pedido, cierre y reapertura sin duplicaciones.
+- Cancelación con devoluciones y error provocado antes de confirmar.
+Conserva los 36 casos existentes y añade los nuevos sin eliminar cobertura anterior.
+5. Restricciones
+- No cambiar las reglas de precios.
+- No modificar la compatibilidad por defecto de toppings.
+- No cambiar el cálculo del costo universal y especial.
+- No cambiar la separación de estados operativos y financieros.
+- No cambiar las reglas de cancelación y devolución.
+- No alterar los valores históricos.
+- No inventar datos de costos.
+- Mantener el diseño y las posiciones de los formularios.
+- Mantener la compatibilidad con Excel de escritorio Windows.
+6. Entrega
+Entrega:
+- XLSX actualizado.
+- Los cinco módulos VBA completos.
+- Código actualizado de ThisWorkbook.
+- Documentación de cambios.
+- Pruebas de aceptación actualizadas.
+- Informe de qué se verificó realmente y qué sigue pendiente.
+No declares el proyecto validado si no se compiló y ejecutó en Microsoft Excel. La meta final continúa siendo un único XLSM integrado, probado y listo para el uso habitual del negocio.
+
+
+
+Mi recomendación final: esta es una buena candidata para convertirse en la versión definitiva. Después de estos ajustes, dejaría de modificar funcionalidades y concentraría todo el esfuerzo en compilar, probar y entregar el XLSM.

@@ -1,0 +1,7 @@
+{
+  "name": "milu-prototipo-visual",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": { "build": "node construir.cjs" },
+  "devDependencies": { "@types/react": "19.3.3" }
+}

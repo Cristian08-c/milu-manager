@@ -1,0 +1,122 @@
+{
+  "system": "Linux-7.3.6-1-cachyos-x86_64-with-glibc2.44",
+  "python": "3.14.10",
+  "sqlite": "3.54.1",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "runs": [
+    {
+      "orders": 100,
+      "lines": 199,
+      "movements": 199,
+      "page": {
+        "p50_ms": 0.454,
+        "p95_ms": 0.497
+      },
+      "search": {
+        "p50_ms": 0.429,
+        "p95_ms": 0.706
+      },
+      "finance": {
+        "p50_ms": 0.829,
+        "p95_ms": 0.983
+      },
+      "write_order": {
+        "p50_ms": 1.604,
+        "p95_ms": 1.937
+      },
+      "plan": [
+        {
+          "id": 4,
+          "parent": 0,
+          "notused": 150,
+          "detail": "SEARCH o USING COVERING INDEX delivered_orders (delivered>? AND delivered<?)"
+        },
+        {
+          "id": 13,
+          "parent": 0,
+          "notused": 61,
+          "detail": "SEARCH i USING INDEX order_lines (ord=?)"
+        }
+      ],
+      "cpu_seconds_80_operations": 0.07,
+      "database_bytes_after_writes": 266240,
+      "process_peak_rss_kib": 75188
+    },
+    {
+      "orders": 5000,
+      "lines": 9999,
+      "movements": 9999,
+      "page": {
+        "p50_ms": 0.517,
+        "p95_ms": 0.592
+      },
+      "search": {
+        "p50_ms": 1.003,
+        "p95_ms": 1.059
+      },
+      "finance": {
+        "p50_ms": 11.905,
+        "p95_ms": 12.435
+      },
+      "write_order": {
+        "p50_ms": 2.048,
+        "p95_ms": 2.482
+      },
+      "plan": [
+        {
+          "id": 4,
+          "parent": 0,
+          "notused": 150,
+          "detail": "SEARCH o USING COVERING INDEX delivered_orders (delivered>? AND delivered<?)"
+        },
+        {
+          "id": 13,
+          "parent": 0,
+          "notused": 61,
+          "detail": "SEARCH i USING INDEX order_lines (ord=?)"
+        }
+      ],
+      "cpu_seconds_80_operations": 0.309,
+      "database_bytes_after_writes": 3289088,
+      "process_peak_rss_kib": 78388
+    },
+    {
+      "orders": 50000,
+      "lines": 99999,
+      "movements": 99999,
+      "page": {
+        "p50_ms": 0.685,
+        "p95_ms": 0.831
+      },
+      "search": {
+        "p50_ms": 6.271,
+        "p95_ms": 8.716
+      },
+      "finance": {
+        "p50_ms": 119.649,
+        "p95_ms": 121.442
+      },
+      "write_order": {
+        "p50_ms": 5.808,
+        "p95_ms": 6.838
+      },
+      "plan": [
+        {
+          "id": 4,
+          "parent": 0,
+          "notused": 150,
+          "detail": "SEARCH o USING COVERING INDEX delivered_orders (delivered>? AND delivered<?)"
+        },
+        {
+          "id": 13,
+          "parent": 0,
+          "notused": 61,
+          "detail": "SEARCH i USING INDEX order_lines (ord=?)"
+        }
+      ],
+      "cpu_seconds_80_operations": 2.645,
+      "database_bytes_after_writes": 31879168,
+      "process_peak_rss_kib": 79856
+    }
+  ]
+}

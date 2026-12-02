@@ -1,0 +1,105 @@
+EDICIÓN PARA AUDITORÍA — REGLAS ACTUALIZADAS
+El libro mantiene las mismas posiciones funcionales y requiere la integración VBA indicada a continuación.
+
+LA MAGIA DE MILÚ
+Edición nativa de Microsoft Excel
+
+ESTADO DE ESTA ENTREGA
+
+La_Magia_de_Milu_Auditoria_4.xlsx contiene el Dashboard, los catálogos, los
+informes, las siete hojas de formulario y las tablas históricas. Los enlaces
+del Dashboard ya navegan dentro del libro. En el XLSX preparado las acciones
+de guardado se activan únicamente después de integrar los módulos VBA.
+
+La edición integrada reúne todos los formularios, datos y automatizaciones
+en un solo XLSM. Para el uso habitual se abre únicamente ese archivo en
+Microsoft Excel de escritorio. Python y los scripts de generación son
+herramientas de desarrollo. La integración se hace una vez en Excel.
+
+INTEGRACIÓN EN EXCEL DE ESCRITORIO
+
+1. Extraiga el ZIP. Abra La_Magia_de_Milu_Auditoria_4.xlsx y elija «Guardar como».
+   Seleccione «Libro de Excel habilitado para macros (*.xlsm)» y el nombre
+   La_Magia_de_Milu.xlsm. Trabaje sobre una copia local con permisos de escritura.
+2. Abra Visual Basic desde Programador o con Alt+F11 en Windows. En el editor,
+   seleccione el proyecto del XLSM. Use Archivo > Importar archivo para añadir
+   los cinco .bas de VBA/. Están codificados en Windows-1252 para Excel/VBE
+   de Windows con configuración occidental.
+3. En el mismo proyecto, abra el objeto ThisWorkbook y pegue el contenido de
+   VBA/ThisWorkbook.txt en su ventana de código. Los eventos de este objeto
+   conectan los cambios de celdas con las listas dependientes y las vistas
+   previas. Se emplean hojas de formulario integradas.
+4. En el editor ejecute Depurar > Compilar VBAProject. Si aparece un mensaje,
+   conserve el XLSX preparado y registre la línea y el texto del error.
+5. Vuelva a Excel. En Macros, seleccione InstalarMilu y ejecútela una vez.
+   El procedimiento añade los botones de Excel y carga las listas e informes.
+   Guarde, cierre y vuelva a abrir el XLSM. Habilite el contenido solo en una
+   copia de origen comprobado y de acuerdo con la política del equipo.
+6. Haga la verificación de aceptación en otra copia del XLSM. Tras comprobarla,
+   conserve un maestro limpio para el negocio y respalde el archivo con fecha.
+
+OPERACIÓN EN EL LIBRO INTEGRADO
+
+• Empiece en Dashboard. Use «Administrar catálogos» para nombres y disponibilidad.
+  «Gestionar toppings» abre esa misma hoja. Seleccione el catálogo Toppings,
+  cargue el registro existente o cree uno nuevo y escriba el costo universal
+  positivo en B12. Los toppings iniciales no tienen costos ficticios: configure
+  cada uno que vaya a usar.
+• En Costos, agregue los ingredientes al borrador. El sistema suma cantidad
+  por valor unitario, mano de obra e indirectos. Deje vacío el precio manual
+  para usar el precio sugerido con el recargo general. Al actualizar una
+  variante, «Conservar costos anteriores» permite cambiar solo el precio o la
+  disponibilidad. Para recalcular el costo, vuelva a introducir el desglose.
+• En Compatibilidades, registre únicamente excepciones. Seleccione producto
+  y topping, indique un costo especial positivo o deje vacío para heredar el
+  universal. Disponible: No bloquea esa combinación. Sin excepción, un topping
+  activo con costo universal es compatible. No se aceptan costos de cero.
+  El costo efectivo se suma antes del recargo; el precio base manual conserva
+  su valor y recibe el incremento de topping con recargo.
+• En Nuevo pedido, filtre por producto si desea reducir la lista. Elija la
+  variante y, si corresponde, añada toppings antes de añadir la línea.
+  Al dejar vacía la selección se guarda Sin topping. Puede quitar una línea
+  por su posición en el borrador, empezando en 1. Si deja el número vacío se
+  quita la última. Registre el anticipo solo si ya lo recibió.
+• En Registrar abono, filtre por cliente o ID y elija un pedido con saldo.
+  Consulte los movimientos e indique el nuevo importe y método.
+• En Gestionar estado, busque y seleccione el pedido. Entregado fija la fecha
+  real y reconoce la venta una vez por línea. Se permite saldo pendiente.
+  «Pagado» significa saldo cubierto. «Cancelado» es operativo: confirme la devolución real de todos los abonos antes de guardar. Excel registra movimientos negativos; no transfiere dinero.
+• En Configuración, seleccione año y mes y pulse Aplicar configuración. El
+  resumen usa la fecha programada, las ventas la real y los cobros netos la del pago o devolución.
+  El resumen muestra utilidad realizada solo para entregados; el gráfico usa
+  nombres históricos. Los reportes quedan en Excel con filtros de las tablas.
+• Antes de cerrar con formularios editados sin registrar, se muestra un aviso.
+  No conserva el borrador; Sí permite cerrar y lo descarta al reabrir.
+  Guarde la operación con su botón, no solo con Ctrl+S.
+• Las fechas automáticas usan la fecha local del equipo. Configure el equipo
+  con la zona horaria de Colombia para la operación del negocio.
+• La entrega con saldo, el reconocimiento al entregar y el precio manual
+  más toppings con recargo están aprobados. La entrega y la cancelación son
+  terminales por decisión aprobada.
+  El libro conserva costos aplicados y abonos. Use un único escritor y un
+  archivo local. Evite coautoría en el maestro de operaciones.
+
+VALIDACIÓN
+
+Se verificaron las hojas, 15 tablas, campos protegidos, relaciones de
+hipervínculos internos, referencias estáticas de los módulos y cinco gráficos.
+Las 16 pruebas de la implementación anterior cubren el modelo de referencia,
+no la ejecución de VBA. Microsoft Excel y el compilador VBA no están
+disponibles en este entorno. Se requiere ejecutar las 36 pruebas de aceptación antes
+de cargar datos comerciales. No se ha validado la integración en Excel para
+Mac. El flujo propuesto para integrar y validar es Excel de escritorio en Windows.
+
+
+TERCERA AUDITORÍA: usar los botones que llaman a EjecutarMilu; no invocar
+las rutinas Guardar directamente desde Alt+F8. Si aparece GUARDADO CONFIRMADO
+seguido de error de interfaz, no repetir la operación; cerrar sin guardar y
+reabrir. Si la recuperación no se pudo verificar, no continuar ni sobrescribir
+el archivo: conservar el respaldo y consultar al desarrollador. El bloqueo
+de seguridad opera en la sesión con VBA y eventos activos. Los 47 escenarios
+deben ejecutarse en una copia local; no se han ejecutado en este entorno.
+
+
+NAVEGACIÓN EDICIÓN 4
+El libro abre en Inicio, con seis módulos y pestañas ocultas. Los enlaces internos funcionan sin VBA; el registro de datos sigue requiriendo integrar las macros. Cada interfaz dispone de un enlace de regreso a Inicio. El Dashboard conserva sus indicadores y acciones. Las 22 hojas operativas originales siguen técnicamente visibles para que funcionen los enlaces; se conservan las seis hojas internas ocultas. Alt+F8 > MostrarPestanasMilu permite al desarrollador mostrar las pestañas; IrInicioMilu vuelve a ocultarlas. Las macros no desprotegen la estructura ni exponen las hojas internas.

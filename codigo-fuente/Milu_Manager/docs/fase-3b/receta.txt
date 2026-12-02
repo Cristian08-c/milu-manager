@@ -1,0 +1,1 @@
+Firefox: configuración, tema oscuro, alta y recarga del catálogo verificados.

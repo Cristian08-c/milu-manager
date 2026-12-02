@@ -1,0 +1,64 @@
+Option Explicit
+
+Private Sub Workbook_Open()
+    Dim estadoEventos As Boolean, descripcion As String
+    estadoEventos = Application.EnableEvents
+    On Error GoTo Restaurar
+    Application.EnableEvents = False
+    ProtegerMilu False
+    LimpiarPedido
+    LimpiarVariante
+    LimpiarAbono
+    LimpiarCatalogo
+    LimpiarCompat
+    Hoja("F Estados").Range("B8:B9,B11:B14,B17").ClearContents
+    With Hoja("F Config")
+        .Range("B8").Value = Hoja("Configuracion").Range("B8").Value2
+        .Range("B9").Value = Hoja("Configuracion").Range("B9").Value2
+        .Range("B10").Value = Margen() * 100
+    End With
+    RefrescarListas
+    ReiniciarMarcas
+    ProtegerMilu True
+    IrInicioMilu
+    Application.EnableEvents = estadoEventos
+    Exit Sub
+Restaurar:
+    descripcion = Err.Description
+    BloquearMilu "No se completó la apertura. Cierre sin guardar y revise el archivo."
+    Application.EnableEvents = estadoEventos
+    MsgBox BloqueoMilu() & vbCrLf & descripcion, vbCritical
+End Sub
+
+Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
+    CambioFormulario Sh, Target
+End Sub
+
+Private Sub Workbook_BeforeClose(Cancel As Boolean)
+    On Error GoTo NoCerrar
+    If TransaccionPendiente() Then BloquearMilu "Existe una operación sin resolver. No guarde el libro."
+    If Len(BloqueoMilu()) > 0 Then
+        If MsgBox(BloqueoMilu() & vbCrLf & "¿Cerrar SIN guardar los cambios de esta sesión?", vbYesNo + vbCritical + vbDefaultButton2) = vbYes Then
+            ' Confirmación explícita: descartar memoria, no sobrescribir el último archivo guardado.
+            ThisWorkbook.Saved = True
+        Else
+            Cancel = True
+        End If
+        Exit Sub
+    End If
+    If HayBorradores() Then
+        If MsgBox("Hay formularios con cambios sin registrar. Si cierra, esos borradores se descartarán al volver a abrir. ¿Cerrar de todos modos?", vbYesNo + vbExclamation + vbDefaultButton2, "La magia de Milú") <> vbYes Then Cancel = True
+    End If
+    Exit Sub
+NoCerrar:
+    Cancel = True
+    MsgBox "No fue posible comprobar los borradores. Revise los formularios antes de cerrar.", vbExclamation
+End Sub
+
+Private Sub Workbook_BeforeSave(ByVal SaveAsUI As Boolean, Cancel As Boolean)
+    If TransaccionPendiente() Then BloquearMilu "Existe una operación sin resolver. No guarde el libro."
+    If Len(BloqueoMilu()) > 0 Then
+        Cancel = True
+        MsgBox BloqueoMilu(), vbCritical, "Guardado bloqueado"
+    End If
+End Sub

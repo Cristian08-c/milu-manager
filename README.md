@@ -83,4 +83,4 @@ Proyecto de desarrollo de software orientado a una necesidad empresarial real.
 
 ## Alcance de este repositorio
 
-Este repositorio presenta el proyecto como caso de estudio. No incluye el código fuente comercial, instaladores, bases de datos de clientes ni información privada del negocio. La publicación de la documentación no concede una licencia para utilizar o redistribuir el aplicativo.
+Este repositorio presenta el proyecto y su [código fuente](codigo-fuente/Milu_Manager). La publicación del código no concede por sí sola una licencia para utilizarlo o redistribuirlo. Se mantienen las licencias de terceros incluidas en el proyecto.

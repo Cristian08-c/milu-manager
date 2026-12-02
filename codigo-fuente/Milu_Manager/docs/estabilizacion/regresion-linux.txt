@@ -1,0 +1,11 @@
+............................s..............s.......s.....s.............. [ 55%]
+.......................s................s........s.....sss               [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/backend/test_auditoria_21.py:321: could not import 'waitress': No module named 'waitress'
+SKIPPED [1] tests/backend/test_cierre.py:10: Flask no disponible: prueba HTTP no ejecutada
+SKIPPED [1] tests/backend/test_cierre.py:209: could not import 'waitress': No module named 'waitress'
+SKIPPED [1] tests/backend/test_escritorio_3a.py:4: Flask no disponible: prueba HTTP no ejecutada
+SKIPPED [2] tests/backend/test_motor.py:11: Flask no disponible: prueba HTTP no ejecutada
+SKIPPED [1] tests/backend/test_motor.py:465: Waitress no disponible en el entorno offline
+SKIPPED [3] tests/backend/test_pedidos_3b.py:4: Flask no disponible: prueba HTTP no ejecutada
+120 passed, 10 skipped in 27.07s

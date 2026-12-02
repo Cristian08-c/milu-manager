@@ -1,0 +1,581 @@
+{
+  "origen": "proyecto local",
+  "archivos": {
+    "Milu_Manager/.gitignore": {
+      "sha256": "3f1bd5509609c43ed5701eb1d3fe0bd3b3655304dabadbf37dd484c31eae402e",
+      "bytes": 356
+    },
+    "Milu_Manager/AGENTS.md": {
+      "sha256": "91d833449498b56ebc2860a8d6a94e0570565bf533087b3c78af10a15befb8bf",
+      "bytes": 5836
+    },
+    "Milu_Manager/PROGRESO.md": {
+      "sha256": "d9e11ce84e512c3efd4e58e3a54f67c0cb9dbc4601b55f640e6f300a7c1d3c7f",
+      "bytes": 23710
+    },
+    "Milu_Manager/PROMPT_MAESTRO.md": {
+      "sha256": "bc80aceb8f6675d323bcaec36873d118e890e7ab762a158667ca4066e0e3a8a2",
+      "bytes": 3070
+    },
+    "Milu_Manager/README.md": {
+      "sha256": "ab3e5e8adff64f16e900f02a1c47ca98dc598c99cdd9997546029f992c35100a",
+      "bytes": 3670
+    },
+    "Milu_Manager/assets/logo_original.png": {
+      "sha256": "42fb41d346b6a47b28ac0b62cf5d05a236e858a97d6c9865a8d92ac375907d3e",
+      "bytes": 2042399
+    },
+    "Milu_Manager/backend/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "Milu_Manager/backend/migrations/env.py": {
+      "sha256": "59c0e28ee0e9daba60432906e03facae56609cc9762f86e1532f021801d86dc9",
+      "bytes": 209
+    },
+    "Milu_Manager/backend/migrations/versions/schema_v1.sql": {
+      "sha256": "0793f119adb59a716b144cdd296d0388f5a674388963549e8fd6e210ded0bbac",
+      "bytes": 7757
+    },
+    "Milu_Manager/backend/migrations/versions/v1.py": {
+      "sha256": "231439922107801b07b8f91982399f2c03f5e740d5415b3f4d4f343808d23a7f",
+      "bytes": 652
+    },
+    "Milu_Manager/backend/milu/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "Milu_Manager/backend/milu/__main__.py": {
+      "sha256": "7d37c61b0a61c55749241e08864f5af289a02e987140815576cb37647bf0501b",
+      "bytes": 2211
+    },
+    "Milu_Manager/backend/milu/api.py": {
+      "sha256": "43c2e63fafbf9b7466bcdf7f48dbc53137b71afb1e3ec2b8d3e0bb17eba612f2",
+      "bytes": 9468
+    },
+    "Milu_Manager/backend/milu/backups.py": {
+      "sha256": "93b07b81f858484cab8965b2a2b5e9c482f741be23052a14a0cb0ad8b2e894e3",
+      "bytes": 6865
+    },
+    "Milu_Manager/backend/milu/catalog.py": {
+      "sha256": "d11760d29d52e3fc230c78b14638d84e50099c09807a43bb61ef27198bea5cb9",
+      "bytes": 4408
+    },
+    "Milu_Manager/backend/milu/configuration.py": {
+      "sha256": "819390560b235e0c8e5defaa2f74952b3681cc0f428649bf7b7e32cddfd8d6fb",
+      "bytes": 1091
+    },
+    "Milu_Manager/backend/milu/desktop_files.py": {
+      "sha256": "7407b649386bbbe59cdc25d84e6815cdde151d6f1a034c346adaff870b4289b3",
+      "bytes": 7240
+    },
+    "Milu_Manager/backend/milu/domain.py": {
+      "sha256": "0459961ca8881cf3f2b5952ca5512877511b3da64d8688ff5b44477f8f6da3bc",
+      "bytes": 2418
+    },
+    "Milu_Manager/backend/milu/exports.py": {
+      "sha256": "4acd79dc3f974a68833bdaea645d2e59681a51d63170aa11d51c6e41d302be3b",
+      "bytes": 8461
+    },
+    "Milu_Manager/backend/milu/instance.py": {
+      "sha256": "bd23a899aa242f44f2a568182533acbcc5d4be25fa8abc161bedffafa551d1e6",
+      "bytes": 910
+    },
+    "Milu_Manager/backend/milu/intents.py": {
+      "sha256": "f649b4194c3b6bc378f35bdf6befc4b94cb245b9685b3bb8e62d6106ec782958",
+      "bytes": 2365
+    },
+    "Milu_Manager/backend/milu/models.py": {
+      "sha256": "d7783c4f67bb14edfd531c6b3cd78c76eb17b0b3ef3562e6a7edd095b67931fc",
+      "bytes": 513
+    },
+    "Milu_Manager/backend/milu/orders.py": {
+      "sha256": "95ef797746993f81c07125d637eefdaae027f176ade2a88b29f8bf9c69560422",
+      "bytes": 10024
+    },
+    "Milu_Manager/backend/milu/recovery.py": {
+      "sha256": "01e5b53c5be88b9cf0e8a0f5f03a7c8781e8f6e8c96e5d49a036060fb98b654b",
+      "bytes": 2894
+    },
+    "Milu_Manager/backend/milu/reports.py": {
+      "sha256": "f4dcbb46fb86372d40de6487eec70fa401ca74f8843029404dc64acd0b3c3ca1",
+      "bytes": 6879
+    },
+    "Milu_Manager/backend/milu/store.py": {
+      "sha256": "93dc176df31b49b5d8a5dafaf44e06c307c72d532c041545bfafcdf56201e610",
+      "bytes": 12232
+    },
+    "Milu_Manager/backend/requirements-linux.lock": {
+      "sha256": "2f21d4cd65b7d2a015fab4eebf591a1fcabb8d5bfb63e61435d48e6e7b22a8f6",
+      "bytes": 218
+    },
+    "Milu_Manager/backend/requirements.txt": {
+      "sha256": "483ffe1267b74b01dc0649c5b4a9363c571f50a52549ad7521ebdb8813a11ce9",
+      "bytes": 136
+    },
+    "Milu_Manager/desktop/Milu-Manager.html": {
+      "sha256": "a0dce4bd50838fba33a2e19365c3939cb40216471bb5347b4f8a99070fbb78d1",
+      "bytes": 914676
+    },
+    "Milu_Manager/desktop/Milu_Manager.pyw": {
+      "sha256": "88ece6ea7011a06d46517f9229c96379a84fc194a2e32c35a720f5cbc11cf25e",
+      "bytes": 5390
+    },
+    "Milu_Manager/docs/01_REGLAS_DE_NEGOCIO.md": {
+      "sha256": "cbec640c769ed7c3d621440dba8cae4d1bc316795282e766c994b1141cc1e05c",
+      "bytes": 10081
+    },
+    "Milu_Manager/docs/02_ARQUITECTURA.md": {
+      "sha256": "1ea2aa7494b176e7e9eefc237daeccdeddf200c14fdc4c1db61039856eb3927e",
+      "bytes": 5829
+    },
+    "Milu_Manager/docs/03_BASE_DE_DATOS.md": {
+      "sha256": "d3de1f8d24968efaa5d2c10caf96137e0af5f8d71956d2c1867bc5c3b3350dab",
+      "bytes": 6820
+    },
+    "Milu_Manager/docs/04_DISENO_UI_UX.md": {
+      "sha256": "901927fe303063946900884736f0319493201c20b8625a2591d98efd9f114f1f",
+      "bytes": 6400
+    },
+    "Milu_Manager/docs/05_FLUJOS_DE_TRABAJO.md": {
+      "sha256": "f300ec4799edf6e7593a81e6fe942a76dd26012c49b9b8128755d328c20878bb",
+      "bytes": 5287
+    },
+    "Milu_Manager/docs/06_INSTALACION_Y_RESPALDOS.md": {
+      "sha256": "6e64bdd438376309bc58d49b25e3439186aa92f46b76323321b4d9fcf3397fc6",
+      "bytes": 4398
+    },
+    "Milu_Manager/docs/07_PRUEBAS_DE_ACEPTACION.md": {
+      "sha256": "72edd185776c1bcef73bdf2e4db7ec0aabc3c8cfe6ea2d68ad7354c05e447bc7",
+      "bytes": 10842
+    },
+    "Milu_Manager/docs/08_DECISIONES_Y_ALCANCE.md": {
+      "sha256": "d1394f523aa9c0f3859ebad9ff573698a35ca66d7a19f14b4d605e2de8a2eb26",
+      "bytes": 4260
+    },
+    "Milu_Manager/docs/DECISIONES_DESARROLLO.md": {
+      "sha256": "b573b2c7f15071e00678b186b5c458328b16eb4a2199ea009492e4f85d9f1f60",
+      "bytes": 13034
+    },
+    "Milu_Manager/docs/ESTADO.md": {
+      "sha256": "5ecb26d8ee282481264e27c6bfcc4d50d867e6e3f20fb587968b69e2b5dc2e19",
+      "bytes": 9978
+    },
+    "Milu_Manager/docs/estabilizacion/GUIA_RAPIDA.md": {
+      "sha256": "27c74af31a233a272a5c2f34509237f03e73a34ddb42181d387a4b00d28950a3",
+      "bytes": 3251
+    },
+    "Milu_Manager/docs/estabilizacion/INFORME.md": {
+      "sha256": "72230aab0c82ad22581ab0a5a3173e4a03f30e9a1434105da54ab47674e33d78",
+      "bytes": 5941
+    },
+    "Milu_Manager/docs/estabilizacion/MATRIZ_85.md": {
+      "sha256": "1443c1ff5186636bc60fd8545645d3e014df0fef26e9742af01f5d2bcca3f269",
+      "bytes": 21343
+    },
+    "Milu_Manager/docs/estabilizacion/regresion-linux.txt": {
+      "sha256": "615a8f91ca9490398301886557efcb5f6c470d245f2354bec5e83fc4831439db",
+      "bytes": 946
+    },
+    "Milu_Manager/docs/estabilizacion/rendimiento-servicios.json": {
+      "sha256": "f452a7f6737460762b4c9b2b3b593a231ba64004bddfe1607d78bcac5461c55c",
+      "bytes": 2805
+    },
+    "Milu_Manager/docs/estabilizacion/ui-fixture.txt": {
+      "sha256": "0c66e8cc6ac8e396333f602ae4055a7e88e41d10cc6105f707eb9eb6ae13c6fe",
+      "bytes": 762
+    },
+    "Milu_Manager/docs/fase-2.1/INFORME.md": {
+      "sha256": "dc6ba5d7334d16e42e6367b9b5ca293621985a1a7149ae6d59e650eeed966d70",
+      "bytes": 10006
+    },
+    "Milu_Manager/docs/fase-2.1/INTEGRACION.md": {
+      "sha256": "79e9c2c2c8072ed4649031ea94413b97d6c6b63bab1d3de11e1f148f41033a39",
+      "bytes": 7213
+    },
+    "Milu_Manager/docs/fase-2.1/resultados/pytest.txt": {
+      "sha256": "9cecb47d9146b475ea4ea92bb8e7e50900c75ed250ae68fa8463630ab49b28d2",
+      "bytes": 10230
+    },
+    "Milu_Manager/docs/fase-2.1/resultados/pytest.xml": {
+      "sha256": "e2c8e1f56afeb84cbd29cd516d55dfaca313ce250677159c08eac16df56de3ae",
+      "bytes": 12074
+    },
+    "Milu_Manager/docs/fase-2/API.md": {
+      "sha256": "6b945bd3a455c7f8aec0baa0c3f67c0d6ca998a02174ff5761b4f52da2ce11d6",
+      "bytes": 8405
+    },
+    "Milu_Manager/docs/fase-2/INFORME.md": {
+      "sha256": "580e2eb931b8de996cc475aba1ca54190b28b38748a5c0d2fb6a7845bc86e1db",
+      "bytes": 12098
+    },
+    "Milu_Manager/docs/fase-2/MATRIZ.md": {
+      "sha256": "2f9c61b53adae46f183ac5040656e8225529976f4d65cbc1bf7e14674cf7e3d1",
+      "bytes": 12461
+    },
+    "Milu_Manager/docs/fase-2/resultados/cierre.txt": {
+      "sha256": "3e100cfefa4699309c2d17f33a1e4439b7bda2bf6a5a4fd7b5f0ad8c22408b05",
+      "bytes": 7342
+    },
+    "Milu_Manager/docs/fase-2/resultados/cierre.xml": {
+      "sha256": "11ef1d141946db5304856d3c39069c5169828df4e09c4a2a13aae07d56082fac",
+      "bytes": 8408
+    },
+    "Milu_Manager/docs/fase-2/resultados/pytest.txt": {
+      "sha256": "daac48daba3a6e06c9666b2147f27c4b95814e0ccf2b7803d834db79078ecf29",
+      "bytes": 5666
+    },
+    "Milu_Manager/docs/fase-2/resultados/pytest.xml": {
+      "sha256": "ae810e22d6c81a633bedd4e387d4f6a8486bae2bbf14a7a6e7a9ba424ea13970",
+      "bytes": 6276
+    },
+    "Milu_Manager/docs/fase-2/resultados/regresion-visual.json": {
+      "sha256": "fc8341e60d55403f4fc552322c630366d5685e849696b3a4114e7715f7bef677",
+      "bytes": 70313
+    },
+    "Milu_Manager/docs/fase-2/resultados/rendimiento-cierre.json": {
+      "sha256": "35805f7cf27d5de78d8655cb0f578fa19a7aab645020e839553c03a9cb950a89",
+      "bytes": 2804
+    },
+    "Milu_Manager/docs/fase-2/resultados/rendimiento.json": {
+      "sha256": "2be2672134cf2c8dfad5436a194b01f8fcfc917ef4a1153ac95a390bb2dfd26a",
+      "bytes": 2808
+    },
+    "Milu_Manager/docs/fase-3a/INFORME.md": {
+      "sha256": "8e621fa6bbed87b2bea6a74f739baa4fba9736fbb25c783d78e53569caac56a5",
+      "bytes": 2742
+    },
+    "Milu_Manager/docs/fase-3a/configuracion-claro.png": {
+      "sha256": "54f8af4f86e95c3694d9b64f907427801a495ac2661c12f3d0084e9f350667b8",
+      "bytes": 78055
+    },
+    "Milu_Manager/docs/fase-3a/productos-oscuro.png": {
+      "sha256": "056ae04286d97ed5a43098ea24f7f061e57cc357f1e81f86ceef93606b9ffbea",
+      "bytes": 87020
+    },
+    "Milu_Manager/docs/fase-3a/pruebas.txt": {
+      "sha256": "eef5578d75d9aee848f8c0e8d1cad2e620b9625676ff4f6bf62c53ea9e58bc05",
+      "bytes": 114
+    },
+    "Milu_Manager/docs/fase-3a/recorrido.txt": {
+      "sha256": "ceb15bd36746ffb59156775402e11c8f002d8f57831df1433cb760c31deea2e9",
+      "bytes": 80
+    },
+    "Milu_Manager/docs/fase-3b/cotizacion-claro.png": {
+      "sha256": "4728ec45a8c36eec3dffa28b57976cdaad399aa086c670f03c629430600f87df",
+      "bytes": 119595
+    },
+    "Milu_Manager/docs/fase-3b/entrega-oscuro.png": {
+      "sha256": "e891a27e469e4ef5161089f26fa3b682dbf4f8054defd461178a07a3e518ecf6",
+      "bytes": 105501
+    },
+    "Milu_Manager/docs/fase-3b/pruebas.txt": {
+      "sha256": "d2a9145d485ca4781eb3423c7ffe420944380d7b4c2e192ac5d3a76dce345b8d",
+      "bytes": 114
+    },
+    "Milu_Manager/docs/fase-3b/receta-compacta.png": {
+      "sha256": "8a80e9988f3f1e185544322ed434f01f2f97513bd930ffa2a8c5994f5c404246",
+      "bytes": 90546
+    },
+    "Milu_Manager/docs/fase-3b/receta.txt": {
+      "sha256": "ceb15bd36746ffb59156775402e11c8f002d8f57831df1433cb760c31deea2e9",
+      "bytes": 80
+    },
+    "Milu_Manager/docs/fase-3b/recorrido.txt": {
+      "sha256": "7880bc54d5eee695178490f8dcbe83b4cea55cb5e4a3166fa3f0e2ccb8b88d7e",
+      "bytes": 309
+    },
+    "Milu_Manager/docs/fase-3c/finanzas-oscuro.png": {
+      "sha256": "0fb599114e82e4d674c71362b6e439b1304f21a3a90a5d4ae1ed542e0cf2675c",
+      "bytes": 110989
+    },
+    "Milu_Manager/docs/fase-3c/inicio-claro.png": {
+      "sha256": "7c1cd20584768af21633f873349928ef896a28de915f119cd2e0710380e5e5c3",
+      "bytes": 158849
+    },
+    "Milu_Manager/docs/fase-3c/pruebas.txt": {
+      "sha256": "ce2caf5212f10520c1d18e048e57f2afaa84818d444237af4c4eb89344279caf",
+      "bytes": 114
+    },
+    "Milu_Manager/docs/fase-3c/recorrido.txt": {
+      "sha256": "af23a6ba5ab3a5fc63313701327074d188d02a22f86778afadbad9f90babca85",
+      "bytes": 238
+    },
+    "Milu_Manager/frontend/construir.cjs": {
+      "sha256": "55463936305c0f085d8806787b47ed3579af2fc1870e1382c947cd34022d721c",
+      "bytes": 3608
+    },
+    "Milu_Manager/frontend/package-lock.json": {
+      "sha256": "5ec42c7f47a8e4698e6d2f90bfbef1471516568616b749b47e3e9324504e7e75",
+      "bytes": 943
+    },
+    "Milu_Manager/frontend/package.json": {
+      "sha256": "571946a978cb87daeeb73a5a318d532a6274b30670436d5afc489bb46daeecb6",
+      "bytes": 178
+    },
+    "Milu_Manager/frontend/src/ajustes.tsx": {
+      "sha256": "67c9850d92ba46794cef7de71fc66dd1ddf1efa8a10227667f5d6a232957b83c",
+      "bytes": 10117
+    },
+    "Milu_Manager/frontend/src/api.ts": {
+      "sha256": "b029650d043e878d7fc1edf8b59575afc280a198f693a3580cefbd23228728a2",
+      "bytes": 1610
+    },
+    "Milu_Manager/frontend/src/app.tsx": {
+      "sha256": "4d00edf8d80f4b0eacb4633a0dd29e02f2d78044f139aa693e96a9e63825ee05",
+      "bytes": 10481
+    },
+    "Milu_Manager/frontend/src/demo.ts": {
+      "sha256": "f29f290abb379a4ffa8681634bb63fc7b39880f889ef0e732647697c0b17c37a",
+      "bytes": 8221
+    },
+    "Milu_Manager/frontend/src/finanzas.tsx": {
+      "sha256": "376f9ed9929b8c9ec6bc58cf913333c46ecc2ca532d6666d33465802fdb40fdc",
+      "bytes": 13357
+    },
+    "Milu_Manager/frontend/src/indicadores.tsx": {
+      "sha256": "92bab5eca43fbd3d049fef5c5ed5a52b72168559d915ca7bc8131d4c4d408c55",
+      "bytes": 3297
+    },
+    "Milu_Manager/frontend/src/informes_live.tsx": {
+      "sha256": "e444d2bec698734fce8d9cfec1c6e7618869514e06921b4df21555a0fb8e3420",
+      "bytes": 12354
+    },
+    "Milu_Manager/frontend/src/inicio.tsx": {
+      "sha256": "2cf8e836277f8f7e57723ced76c1ee72a263a83eacbe3c846214a5b96c1fdbd2",
+      "bytes": 8890
+    },
+    "Milu_Manager/frontend/src/live.tsx": {
+      "sha256": "adb080bfcbb49a61e7199aace5ef17be934e7484c4fa0895064746cd0108b786",
+      "bytes": 23938
+    },
+    "Milu_Manager/frontend/src/marca.webp": {
+      "sha256": "bfbc1ab3584a1c3c6bb430c461e1907fc8c654c3812c2873f408ef63918b36ed",
+      "bytes": 36540
+    },
+    "Milu_Manager/frontend/src/pedidos.tsx": {
+      "sha256": "15a88cb0870c6555147b4ba4bedc84cde815232212524586af41009feb1f58e6",
+      "bytes": 27971
+    },
+    "Milu_Manager/frontend/src/pedidos_live.tsx": {
+      "sha256": "15c032e4826528305200bd001c3a37e31274f92317b7476884c60c5de5bb4929",
+      "bytes": 35454
+    },
+    "Milu_Manager/frontend/src/preferencias.tsx": {
+      "sha256": "392cdad57aa2aa5dc711a74c6b2d45cb82c4a13e1ae4dd3ae1beb68a4eaf6ab3",
+      "bytes": 3552
+    },
+    "Milu_Manager/frontend/src/productos.tsx": {
+      "sha256": "6c1a03f151f40cb2edfd14c10f1295d16f0df9d1b0bf5bce70cc8dca329ef369",
+      "bytes": 22770
+    },
+    "Milu_Manager/frontend/src/sello.webp": {
+      "sha256": "43130de9e35059978f363280233475e94738abc4c3e1020479b4b4310fbdd8a2",
+      "bytes": 8120
+    },
+    "Milu_Manager/frontend/src/taller.css": {
+      "sha256": "72f29585a89f603baa9705ed911f48660b8ce703034bf343370bae837802a2ca",
+      "bytes": 38462
+    },
+    "Milu_Manager/frontend/src/ui.tsx": {
+      "sha256": "157ac43974728bff0f3a303c0ff0b67fff0e65b625b7440d99813a76d59c6277",
+      "bytes": 14492
+    },
+    "Milu_Manager/frontend/vendor/LICENSE.txt": {
+      "sha256": "47152d1b41229921f55159c2a93e91613b2391d7c690fa54593c7e750d460269",
+      "bytes": 1144
+    },
+    "Milu_Manager/frontend/vendor/react-dom.js": {
+      "sha256": "b335f71a94c6ce7cde50bac533fa93af70a2cc8ac06b1acbce4d4091e8ba0caf",
+      "bytes": 572084
+    },
+    "Milu_Manager/frontend/vendor/react.js": {
+      "sha256": "3d4482e396bcf3aa527eff604dc3a1988f60357899c1a9ce071d61f11ca4d911",
+      "bytes": 69117
+    },
+    "Milu_Manager/frontend/vendor/recursos.lock.json": {
+      "sha256": "fc1c1c616fee58437bb9bb63657251bf8c666cdab61480ae69bfe93266ad7d8e",
+      "bytes": 349
+    },
+    "Milu_Manager/installer/LEEME.md": {
+      "sha256": "0c49db18b690a5ab683b36f39502f751ce3c16430b8e73d2dbb1546b8d736e94",
+      "bytes": 2223
+    },
+    "Milu_Manager/installer/Milu_Manager.iss": {
+      "sha256": "6693e9dac90bf679f348fe1c74542aaf0dff588a4774dfd6420cd94a234657ad",
+      "bytes": 2702
+    },
+    "Milu_Manager/installer/Milu_Manager.spec": {
+      "sha256": "8d63736d7d1fff5f15fab5c1eebdfc1d3beb5ca1b637ba03acb6d75543a20628",
+      "bytes": 1649
+    },
+    "Milu_Manager/installer/build.ps1": {
+      "sha256": "6d88a45f1640ea7c6a22d23bf8d90f5aab8edeab6121b3e75deef1098edc4dee",
+      "bytes": 3298
+    },
+    "Milu_Manager/installer/milu.ico": {
+      "sha256": "cb21a8ec1efd7fad030f4caf9885cea473bf2bf632e4128f99da4f154b77bda1",
+      "bytes": 147644
+    },
+    "Milu_Manager/installer/requirements-win.txt": {
+      "sha256": "ed12373780e256ba285871716e52d4c632ed6278e2a0bfb8dc70fb0239d07800",
+      "bytes": 199
+    },
+    "Milu_Manager/prototipo/Milu-Manager.html": {
+      "sha256": "e263e51ad6689bf69ddbdc475c0ffe962a04beb4bd0e31d52bb1166a2316f001",
+      "bytes": 905525
+    },
+    "Milu_Manager/referencias/Excel_Corregido.xlsm": {
+      "sha256": "1c4f8d82e7ebc04a72ec95efb555aa090d2813f959f45cd2382f0a8da7e7b33d",
+      "bytes": 468482
+    },
+    "Milu_Manager/referencias/Excel_V5_no_validado.xlsm": {
+      "sha256": "39fc78bd54489679fac5d47a87aea6f218cd2598aeac883ec150d362ebed3c9c",
+      "bytes": 474181
+    },
+    "Milu_Manager/referencias/LEEME.md": {
+      "sha256": "0d84cec43ab372dea82b629eb50617f7903d0412cc5358ae04db7e5fec45e9d8",
+      "bytes": 1317
+    },
+    "Milu_Manager/referencias/auditoria_2_retroalimentacion.txt": {
+      "sha256": "536791f20cd871c07e7a6bacb27116e6872fbd1ed912f651d81af707070964e9",
+      "bytes": 11749
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/ACEPTACION.txt": {
+      "sha256": "a27d248bcabb171ac78a09985422840fcc4ccd086414300748ab8a7dc1a342aa",
+      "bytes": 12470
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/CAMBIOS_Y_VERIFICACION.txt": {
+      "sha256": "82f67815ce2c80276044e61e1b9242a0b350eb60f21f251ec8583fc916dcfa13",
+      "bytes": 3831
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/INTEGRACION.txt": {
+      "sha256": "9cf38f8e71896c79bd1859b4c7b0d254c6e7426695c3b04079022cbdcc7858e6",
+      "bytes": 7133
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/LEEME_AUDITORIA.md": {
+      "sha256": "1b163a713834bcbca842cbecca12919515d5d292a1a0c72823881c615dec1c38",
+      "bytes": 2759
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/La_Magia_de_Milu_Auditoria_4.xlsx": {
+      "sha256": "2cb07818d723b8ece6e7ea9f00582115374f866af9141316837f04d023db4459",
+      "bytes": 293333
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/REGLAS_DE_NEGOCIO.md": {
+      "sha256": "b9e103ff899afa0c217bd231a35f77ec3fed6f918d0e1c53931587ed1d71b146",
+      "bytes": 4414
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/VBA/ThisWorkbook.txt": {
+      "sha256": "abb846077da35ecd74b35fa5b352eba2b22628482030b274b4e890ab5234fec0",
+      "bytes": 2527
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/VBA/mdlMiluDatos.bas": {
+      "sha256": "59239173c8772f531b0ace474b77a0cac596780a0ea88a8b107157e2bb02f76e",
+      "bytes": 14776
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/VBA/mdlMiluInformes.bas": {
+      "sha256": "6a5c168f6cbd641f7c77d612c1ef6b1716cbdc39002e74694a81ad4d54446780",
+      "bytes": 13621
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/VBA/mdlMiluInterfaz.bas": {
+      "sha256": "9937d50f2912229f8a8ad0fb5ca07796cf66050dc7e7f60196c86e1765962d6f",
+      "bytes": 19673
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/VBA/mdlMiluOperaciones.bas": {
+      "sha256": "50f9f5243e73866d1553556fce14ca93bf7ba6faafd36d5e57f9d411d52c6948",
+      "bytes": 16355
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/VBA/mdlMiluPedidos.bas": {
+      "sha256": "4b737ceaf2172690d885b4fb249560ef632425da0c8d202bc525a0942bb42711",
+      "bytes": 9510
+    },
+    "Milu_Manager/referencias/excel_auditoria_4/Vista_previa_Inicio.png": {
+      "sha256": "9c302135b5fc6dbc472788efdd0ec1f1de15483347e12b07f9c3d1eaab2b75dd",
+      "bytes": 160203
+    },
+    "Milu_Manager/referencias/formatos_originales.pdf": {
+      "sha256": "7cdeb85489abf024e5101334fa316f789775668f7c2b78e72e5f713302cca009",
+      "bytes": 791495
+    },
+    "Milu_Manager/scripts/auditoria_fase2.py": {
+      "sha256": "12ecff4c7b6e427569036f3e2cb1df3b6e3471caa96eab46e0cf216c7d1f8d18",
+      "bytes": 3929
+    },
+    "Milu_Manager/scripts/verificar_integracion.sh": {
+      "sha256": "4f480e2dabed116aa356f1613081534ceba35b3fa2c93752ae2e0c7ab257be4f",
+      "bytes": 519
+    },
+    "Milu_Manager/tests/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "Milu_Manager/tests/backend/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "Milu_Manager/tests/backend/medir.py": {
+      "sha256": "a9bfa5adfbe14f63453f007791305f4b91f979e595636c57490ba5d489cd7751",
+      "bytes": 3051
+    },
+    "Milu_Manager/tests/backend/test_auditoria_21.py": {
+      "sha256": "7355536f83761877c0df2afe43ac55000defc87078fade98d08afd2b8cff87d9",
+      "bytes": 14297
+    },
+    "Milu_Manager/tests/backend/test_bloque_3c.py": {
+      "sha256": "2f709eac61bef6e0b5274edf7e833e3f419d380576cb14289066206269a02f59",
+      "bytes": 4514
+    },
+    "Milu_Manager/tests/backend/test_cierre.py": {
+      "sha256": "503022b5404968ebd814d52518f6e216089feb21c3b7e30fd1f9f7554347b1e3",
+      "bytes": 14708
+    },
+    "Milu_Manager/tests/backend/test_escritorio_3a.py": {
+      "sha256": "a6ef937b3a39c164387261e9a0a06400010251a7c38ea615d5e1241687f5441a",
+      "bytes": 2212
+    },
+    "Milu_Manager/tests/backend/test_estabilizacion.py": {
+      "sha256": "71e3c9367cc5868ceb5b7c335f1a809ce937d1e5535618d2a7449fb1ea262182",
+      "bytes": 2822
+    },
+    "Milu_Manager/tests/backend/test_motor.py": {
+      "sha256": "d240eec545e0f36ca2977a248d45eedb38aadd0c38dffc29da2f6a777b413727",
+      "bytes": 24733
+    },
+    "Milu_Manager/tests/backend/test_pedidos_3b.py": {
+      "sha256": "141b98007d0f2d82a0ed9cca72142c1054bb886264711cf5b23dec9c2bf1005a",
+      "bytes": 3748
+    },
+    "Milu_Manager/tests/ui/capturar.py": {
+      "sha256": "a0dc69970ef9eb66e9305a9e472e93342800f081321c9ec7afe9cdff89097323",
+      "bytes": 5423
+    },
+    "Milu_Manager/tests/ui/escritorio_3a.mjs": {
+      "sha256": "eda65342abfc76419f2603d8e91c8ba67cfc1c90348375e021bb8416e4068bb5",
+      "bytes": 6406
+    },
+    "Milu_Manager/tests/ui/escritorio_3a.py": {
+      "sha256": "08b251373e7c0378d2cc2e06f9fa2401dd930444ad5e33459d4975be83f4ee9b",
+      "bytes": 851
+    },
+    "Milu_Manager/tests/ui/informes_3c.mjs": {
+      "sha256": "c7d05d61670161314b5f8365c5dd826733b2287db02d0dd92facbb695a362e80",
+      "bytes": 4771
+    },
+    "Milu_Manager/tests/ui/informes_3c.py": {
+      "sha256": "7b98503792bd10102f1124649e7653290d2adb2f2ecf1ffdf67e0250e94f7b97",
+      "bytes": 1763
+    },
+    "Milu_Manager/tests/ui/pedidos_3b.mjs": {
+      "sha256": "3ace7c2911759bd6520bd69cb3ea18c3306b94b2d74a9200bdd8c7833a88c244",
+      "bytes": 7915
+    },
+    "Milu_Manager/tests/ui/pedidos_3b.py": {
+      "sha256": "a997c2235cb2e5d3ef03cc3b7dee081b0540197479573ac1df72100de29c5f9e",
+      "bytes": 1394
+    },
+    "Milu_Manager/tests/ui/recorridos.js": {
+      "sha256": "d9872b77cc11bf160c415e0690e478a7a83285eb6199225059cf6fd2daef7970",
+      "bytes": 20534
+    }
+  }
+}

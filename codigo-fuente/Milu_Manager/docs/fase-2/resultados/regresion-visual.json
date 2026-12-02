@@ -1,0 +1,2684 @@
+[
+  {
+    "caso": "inicio-1366x768-claro",
+    "view": "inicio",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 111,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "inicio-1366x768-oscuro",
+    "view": "inicio",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 111,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "inicio-1920x1080-claro",
+    "view": "inicio",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 111,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "inicio-1920x1080-oscuro",
+    "view": "inicio",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 111,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "inicio-vacio-1366x768-claro",
+    "view": "inicio-vacio",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Estado vacío y acción al catálogo",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 67,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "inicio-vacio-1366x768-oscuro",
+    "view": "inicio-vacio",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Estado vacío y acción al catálogo",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 67,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "inicio-vacio-1920x1080-claro",
+    "view": "inicio-vacio",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Estado vacío y acción al catálogo",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 67,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "inicio-vacio-1920x1080-oscuro",
+    "view": "inicio-vacio",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Estado vacío y acción al catálogo",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 67,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "pedidos-1366x768-claro",
+    "view": "pedidos",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 91,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "pedidos-1366x768-oscuro",
+    "view": "pedidos",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 91,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "pedidos-1920x1080-claro",
+    "view": "pedidos",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 91,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "pedidos-1920x1080-oscuro",
+    "view": "pedidos",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 91,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "ficha-1366x768-claro",
+    "view": "ficha",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 45,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "ficha-1366x768-oscuro",
+    "view": "ficha",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 45,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "ficha-1920x1080-claro",
+    "view": "ficha",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 45,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "ficha-1920x1080-oscuro",
+    "view": "ficha",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 45,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "nuevo-mixto-1366x768-claro",
+    "view": "nuevo-mixto",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 63,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "nuevo-mixto-1366x768-oscuro",
+    "view": "nuevo-mixto",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 63,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "nuevo-mixto-1920x1080-claro",
+    "view": "nuevo-mixto",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 63,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "nuevo-mixto-1920x1080-oscuro",
+    "view": "nuevo-mixto",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 63,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-1366x768-claro",
+    "view": "receta",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Receta de 5 ingredientes",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 83,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-1366x768-oscuro",
+    "view": "receta",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Receta de 5 ingredientes",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 83,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-1920x1080-claro",
+    "view": "receta",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Receta de 5 ingredientes",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 83,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-1920x1080-oscuro",
+    "view": "receta",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Receta de 5 ingredientes",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 83,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "excepciones-1366x768-claro",
+    "view": "excepciones",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Tres estados de costo por producto",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 59,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "excepciones-1366x768-oscuro",
+    "view": "excepciones",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Tres estados de costo por producto",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 59,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "excepciones-1920x1080-claro",
+    "view": "excepciones",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Tres estados de costo por producto",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 59,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "excepciones-1920x1080-oscuro",
+    "view": "excepciones",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Tres estados de costo por producto",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 59,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "finanzas-1366x768-claro",
+    "view": "finanzas",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 90,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "finanzas-1366x768-oscuro",
+    "view": "finanzas",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 90,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "finanzas-1920x1080-claro",
+    "view": "finanzas",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 90,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "finanzas-1920x1080-oscuro",
+    "view": "finanzas",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 90,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "exportar-1366x768-claro",
+    "view": "exportar",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo",
+      "Diálogo de exportación abierto"
+    ],
+    "contraste": {
+      "elementos": 16,
+      "minimo": 5.79
+    },
+    "ok": true
+  },
+  {
+    "caso": "exportar-1366x768-oscuro",
+    "view": "exportar",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo",
+      "Diálogo de exportación abierto"
+    ],
+    "contraste": {
+      "elementos": 16,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "exportar-1920x1080-claro",
+    "view": "exportar",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo",
+      "Diálogo de exportación abierto"
+    ],
+    "contraste": {
+      "elementos": 16,
+      "minimo": 5.79
+    },
+    "ok": true
+  },
+  {
+    "caso": "exportar-1920x1080-oscuro",
+    "view": "exportar",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo",
+      "Diálogo de exportación abierto"
+    ],
+    "contraste": {
+      "elementos": 16,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "ajustes-1366x768-claro",
+    "view": "ajustes",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 48,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "ajustes-1366x768-oscuro",
+    "view": "ajustes",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 48,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "ajustes-1920x1080-claro",
+    "view": "ajustes",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 48,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "ajustes-1920x1080-oscuro",
+    "view": "ajustes",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 48,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-1366x768-claro",
+    "view": "asistente",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 16,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-1366x768-oscuro",
+    "view": "asistente",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 16,
+      "minimo": 6.73
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-1920x1080-claro",
+    "view": "asistente",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 16,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-1920x1080-oscuro",
+    "view": "asistente",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 16,
+      "minimo": 6.73
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-2-1366x768-claro",
+    "view": "asistente-2",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 19,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-2-1366x768-oscuro",
+    "view": "asistente-2",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 19,
+      "minimo": 6.73
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-2-1920x1080-claro",
+    "view": "asistente-2",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 19,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-2-1920x1080-oscuro",
+    "view": "asistente-2",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 19,
+      "minimo": 6.73
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-3-1366x768-claro",
+    "view": "asistente-3",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 15,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-3-1366x768-oscuro",
+    "view": "asistente-3",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 15,
+      "minimo": 6.73
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-3-1920x1080-claro",
+    "view": "asistente-3",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 15,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-3-1920x1080-oscuro",
+    "view": "asistente-3",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 15,
+      "minimo": 6.73
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-4-1366x768-claro",
+    "view": "asistente-4",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 19,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-4-1366x768-oscuro",
+    "view": "asistente-4",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 19,
+      "minimo": 6.73
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-4-1920x1080-claro",
+    "view": "asistente-4",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 19,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "asistente-4-1920x1080-oscuro",
+    "view": "asistente-4",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Paso solicitado del asistente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 19,
+      "minimo": 6.73
+    },
+    "ok": true
+  },
+  {
+    "caso": "catalogo-1366x768-claro",
+    "view": "catalogo",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 56,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "catalogo-1366x768-oscuro",
+    "view": "catalogo",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 56,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "catalogo-1920x1080-claro",
+    "view": "catalogo",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 56,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "catalogo-1920x1080-oscuro",
+    "view": "catalogo",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 56,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-15-1366x768-claro",
+    "view": "receta-15",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Foco en nueva fila 6",
+      "Foco en nueva fila 7",
+      "Foco en nueva fila 8",
+      "Foco en nueva fila 9",
+      "Foco en nueva fila 10",
+      "Foco en nueva fila 11",
+      "Foco en nueva fila 12",
+      "Foco en nueva fila 13",
+      "Foco en nueva fila 14",
+      "Foco en nueva fila 15",
+      "Receta de 15 ingredientes",
+      "Cantidad decimal colombiana",
+      "Última fila visible mediante desplazamiento local",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 143,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-15-1366x768-oscuro",
+    "view": "receta-15",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Foco en nueva fila 6",
+      "Foco en nueva fila 7",
+      "Foco en nueva fila 8",
+      "Foco en nueva fila 9",
+      "Foco en nueva fila 10",
+      "Foco en nueva fila 11",
+      "Foco en nueva fila 12",
+      "Foco en nueva fila 13",
+      "Foco en nueva fila 14",
+      "Foco en nueva fila 15",
+      "Receta de 15 ingredientes",
+      "Cantidad decimal colombiana",
+      "Última fila visible mediante desplazamiento local",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 143,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-15-1920x1080-claro",
+    "view": "receta-15",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Foco en nueva fila 6",
+      "Foco en nueva fila 7",
+      "Foco en nueva fila 8",
+      "Foco en nueva fila 9",
+      "Foco en nueva fila 10",
+      "Foco en nueva fila 11",
+      "Foco en nueva fila 12",
+      "Foco en nueva fila 13",
+      "Foco en nueva fila 14",
+      "Foco en nueva fila 15",
+      "Receta de 15 ingredientes",
+      "Cantidad decimal colombiana",
+      "Última fila visible mediante desplazamiento local",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 143,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-15-1920x1080-oscuro",
+    "view": "receta-15",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Foco en nueva fila 6",
+      "Foco en nueva fila 7",
+      "Foco en nueva fila 8",
+      "Foco en nueva fila 9",
+      "Foco en nueva fila 10",
+      "Foco en nueva fila 11",
+      "Foco en nueva fila 12",
+      "Foco en nueva fila 13",
+      "Foco en nueva fila 14",
+      "Foco en nueva fila 15",
+      "Receta de 15 ingredientes",
+      "Cantidad decimal colombiana",
+      "Última fila visible mediante desplazamiento local",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 143,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-30-1366x768-claro",
+    "view": "receta-30",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Foco en nueva fila 6",
+      "Foco en nueva fila 7",
+      "Foco en nueva fila 8",
+      "Foco en nueva fila 9",
+      "Foco en nueva fila 10",
+      "Foco en nueva fila 11",
+      "Foco en nueva fila 12",
+      "Foco en nueva fila 13",
+      "Foco en nueva fila 14",
+      "Foco en nueva fila 15",
+      "Foco en nueva fila 16",
+      "Foco en nueva fila 17",
+      "Foco en nueva fila 18",
+      "Foco en nueva fila 19",
+      "Foco en nueva fila 20",
+      "Foco en nueva fila 21",
+      "Foco en nueva fila 22",
+      "Foco en nueva fila 23",
+      "Foco en nueva fila 24",
+      "Foco en nueva fila 25",
+      "Foco en nueva fila 26",
+      "Foco en nueva fila 27",
+      "Foco en nueva fila 28",
+      "Foco en nueva fila 29",
+      "Foco en nueva fila 30",
+      "Receta de 30 ingredientes",
+      "Cantidad decimal colombiana",
+      "Última fila visible mediante desplazamiento local",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 233,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-30-1366x768-oscuro",
+    "view": "receta-30",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Foco en nueva fila 6",
+      "Foco en nueva fila 7",
+      "Foco en nueva fila 8",
+      "Foco en nueva fila 9",
+      "Foco en nueva fila 10",
+      "Foco en nueva fila 11",
+      "Foco en nueva fila 12",
+      "Foco en nueva fila 13",
+      "Foco en nueva fila 14",
+      "Foco en nueva fila 15",
+      "Foco en nueva fila 16",
+      "Foco en nueva fila 17",
+      "Foco en nueva fila 18",
+      "Foco en nueva fila 19",
+      "Foco en nueva fila 20",
+      "Foco en nueva fila 21",
+      "Foco en nueva fila 22",
+      "Foco en nueva fila 23",
+      "Foco en nueva fila 24",
+      "Foco en nueva fila 25",
+      "Foco en nueva fila 26",
+      "Foco en nueva fila 27",
+      "Foco en nueva fila 28",
+      "Foco en nueva fila 29",
+      "Foco en nueva fila 30",
+      "Receta de 30 ingredientes",
+      "Cantidad decimal colombiana",
+      "Última fila visible mediante desplazamiento local",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 233,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-30-1920x1080-claro",
+    "view": "receta-30",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Foco en nueva fila 6",
+      "Foco en nueva fila 7",
+      "Foco en nueva fila 8",
+      "Foco en nueva fila 9",
+      "Foco en nueva fila 10",
+      "Foco en nueva fila 11",
+      "Foco en nueva fila 12",
+      "Foco en nueva fila 13",
+      "Foco en nueva fila 14",
+      "Foco en nueva fila 15",
+      "Foco en nueva fila 16",
+      "Foco en nueva fila 17",
+      "Foco en nueva fila 18",
+      "Foco en nueva fila 19",
+      "Foco en nueva fila 20",
+      "Foco en nueva fila 21",
+      "Foco en nueva fila 22",
+      "Foco en nueva fila 23",
+      "Foco en nueva fila 24",
+      "Foco en nueva fila 25",
+      "Foco en nueva fila 26",
+      "Foco en nueva fila 27",
+      "Foco en nueva fila 28",
+      "Foco en nueva fila 29",
+      "Foco en nueva fila 30",
+      "Receta de 30 ingredientes",
+      "Cantidad decimal colombiana",
+      "Última fila visible mediante desplazamiento local",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 233,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "receta-30-1920x1080-oscuro",
+    "view": "receta-30",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Editor con desglose",
+      "Foco en nueva fila 6",
+      "Foco en nueva fila 7",
+      "Foco en nueva fila 8",
+      "Foco en nueva fila 9",
+      "Foco en nueva fila 10",
+      "Foco en nueva fila 11",
+      "Foco en nueva fila 12",
+      "Foco en nueva fila 13",
+      "Foco en nueva fila 14",
+      "Foco en nueva fila 15",
+      "Foco en nueva fila 16",
+      "Foco en nueva fila 17",
+      "Foco en nueva fila 18",
+      "Foco en nueva fila 19",
+      "Foco en nueva fila 20",
+      "Foco en nueva fila 21",
+      "Foco en nueva fila 22",
+      "Foco en nueva fila 23",
+      "Foco en nueva fila 24",
+      "Foco en nueva fila 25",
+      "Foco en nueva fila 26",
+      "Foco en nueva fila 27",
+      "Foco en nueva fila 28",
+      "Foco en nueva fila 29",
+      "Foco en nueva fila 30",
+      "Receta de 30 ingredientes",
+      "Cantidad decimal colombiana",
+      "Última fila visible mediante desplazamiento local",
+      "Resumen económico visible durante el desplazamiento",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 233,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "abono-1366x768-claro",
+    "view": "abono",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 6.21
+    },
+    "ok": true
+  },
+  {
+    "caso": "abono-1366x768-oscuro",
+    "view": "abono",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 7.09
+    },
+    "ok": true
+  },
+  {
+    "caso": "abono-1920x1080-claro",
+    "view": "abono",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 6.21
+    },
+    "ok": true
+  },
+  {
+    "caso": "abono-1920x1080-oscuro",
+    "view": "abono",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 7.09
+    },
+    "ok": true
+  },
+  {
+    "caso": "cancelacion-1366x768-claro",
+    "view": "cancelacion",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Exige confirmar la devolución",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 5.82
+    },
+    "ok": true
+  },
+  {
+    "caso": "cancelacion-1366x768-oscuro",
+    "view": "cancelacion",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Exige confirmar la devolución",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 7.44
+    },
+    "ok": true
+  },
+  {
+    "caso": "cancelacion-1920x1080-claro",
+    "view": "cancelacion",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Exige confirmar la devolución",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 5.82
+    },
+    "ok": true
+  },
+  {
+    "caso": "cancelacion-1920x1080-oscuro",
+    "view": "cancelacion",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Exige confirmar la devolución",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 7.44
+    },
+    "ok": true
+  },
+  {
+    "caso": "editar-1366x768-claro",
+    "view": "editar",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 61,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "editar-1366x768-oscuro",
+    "view": "editar",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 61,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "editar-1920x1080-claro",
+    "view": "editar",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 61,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "editar-1920x1080-oscuro",
+    "view": "editar",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 61,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-edicion-1366x768-claro",
+    "view": "confirmar-edicion",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 15,
+      "minimo": 6.21
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-edicion-1366x768-oscuro",
+    "view": "confirmar-edicion",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 15,
+      "minimo": 7.09
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-edicion-1920x1080-claro",
+    "view": "confirmar-edicion",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 15,
+      "minimo": 6.21
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-edicion-1920x1080-oscuro",
+    "view": "confirmar-edicion",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 15,
+      "minimo": 7.09
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-pedido-1366x768-claro",
+    "view": "confirmar-pedido",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 13,
+      "minimo": 6.21
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-pedido-1366x768-oscuro",
+    "view": "confirmar-pedido",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 13,
+      "minimo": 7.09
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-pedido-1920x1080-claro",
+    "view": "confirmar-pedido",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 13,
+      "minimo": 6.21
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-pedido-1920x1080-oscuro",
+    "view": "confirmar-pedido",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 13,
+      "minimo": 7.09
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-entrega-1366x768-claro",
+    "view": "confirmar-entrega",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 4,
+      "minimo": 6.21
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-entrega-1366x768-oscuro",
+    "view": "confirmar-entrega",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 4,
+      "minimo": 7.09
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-entrega-1920x1080-claro",
+    "view": "confirmar-entrega",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 4,
+      "minimo": 6.21
+    },
+    "ok": true
+  },
+  {
+    "caso": "confirmar-entrega-1920x1080-oscuro",
+    "view": "confirmar-entrega",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Búsqueda y apertura de ficha",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 4,
+      "minimo": 7.09
+    },
+    "ok": true
+  },
+  {
+    "caso": "selector-1366x768-claro",
+    "view": "selector",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 71,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "selector-1366x768-oscuro",
+    "view": "selector",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 71,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "selector-1920x1080-claro",
+    "view": "selector",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 71,
+      "minimo": 5.28
+    },
+    "ok": true
+  },
+  {
+    "caso": "selector-1920x1080-oscuro",
+    "view": "selector",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 71,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "filtros-pedidos-1366x768-claro",
+    "view": "filtros-pedidos",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 67,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "filtros-pedidos-1366x768-oscuro",
+    "view": "filtros-pedidos",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 67,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "filtros-pedidos-1920x1080-claro",
+    "view": "filtros-pedidos",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 67,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "filtros-pedidos-1920x1080-oscuro",
+    "view": "filtros-pedidos",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 67,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "respaldos-1366x768-claro",
+    "view": "respaldos",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 48,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "respaldos-1366x768-oscuro",
+    "view": "respaldos",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 48,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "respaldos-1920x1080-claro",
+    "view": "respaldos",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 48,
+      "minimo": 5.62
+    },
+    "ok": true
+  },
+  {
+    "caso": "respaldos-1920x1080-oscuro",
+    "view": "respaldos",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 48,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "restaurar-1366x768-claro",
+    "view": "restaurar",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 5.79
+    },
+    "ok": true
+  },
+  {
+    "caso": "restaurar-1366x768-oscuro",
+    "view": "restaurar",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "restaurar-1920x1080-claro",
+    "view": "restaurar",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 5.79
+    },
+    "ok": true
+  },
+  {
+    "caso": "restaurar-1920x1080-oscuro",
+    "view": "restaurar",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 8,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "exportar-consolidado-1366x768-claro",
+    "view": "exportar-consolidado",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 10,
+      "minimo": 5.79
+    },
+    "ok": true
+  },
+  {
+    "caso": "exportar-consolidado-1366x768-oscuro",
+    "view": "exportar-consolidado",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 10,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "exportar-consolidado-1920x1080-claro",
+    "view": "exportar-consolidado",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 10,
+      "minimo": 5.79
+    },
+    "ok": true
+  },
+  {
+    "caso": "exportar-consolidado-1920x1080-oscuro",
+    "view": "exportar-consolidado",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 10,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "regresion-1366x768-claro",
+    "view": "regresion",
+    "dark": false,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Búsqueda y apertura de ficha",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Guardado del borrador señalado como simulado",
+      "Recuperación del borrador en sesión",
+      "Selección parcial recuperada con el borrador",
+      "Cerrar la confirmación devuelve el foco a Revisar pedido",
+      "Confirmación abre ficha",
+      "Abono con miles y centavos colombianos",
+      "Movimiento visible desde la ficha",
+      "Entrega bloquea edición y permite cobrar saldo",
+      "Volver desde cancelación conserva el pedido activo",
+      "Cancelación muestra devolución y estado financiero",
+      "Unidades incompatibles visibles en la fila",
+      "No se confirma una receta incompatible",
+      "Edición de receta de demostración",
+      "Excepción por producto",
+      "Retorno al costo universal",
+      "Informe de caja con salidas",
+      "Cartera global etiquetada",
+      "Restauración señalizada como vista previa",
+      "Estado de la copia simulada",
+      "Reemplazo exige confirmación",
+      "Campo obligatorio inválido impide confirmar",
+      "Error accesible por falta de líneas",
+      "Período entre años con cartera global conservada",
+      "Menú colapsable",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 74,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "regresion-1366x768-claro-zoom1.25",
+    "view": "regresion",
+    "dark": false,
+    "zoom": 1.25,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Búsqueda y apertura de ficha",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Guardado del borrador señalado como simulado",
+      "Recuperación del borrador en sesión",
+      "Selección parcial recuperada con el borrador",
+      "Cerrar la confirmación devuelve el foco a Revisar pedido",
+      "Confirmación abre ficha",
+      "Abono con miles y centavos colombianos",
+      "Movimiento visible desde la ficha",
+      "Entrega bloquea edición y permite cobrar saldo",
+      "Volver desde cancelación conserva el pedido activo",
+      "Cancelación muestra devolución y estado financiero",
+      "Unidades incompatibles visibles en la fila",
+      "No se confirma una receta incompatible",
+      "Edición de receta de demostración",
+      "Excepción por producto",
+      "Retorno al costo universal",
+      "Informe de caja con salidas",
+      "Cartera global etiquetada",
+      "Restauración señalizada como vista previa",
+      "Estado de la copia simulada",
+      "Reemplazo exige confirmación",
+      "Campo obligatorio inválido impide confirmar",
+      "Error accesible por falta de líneas",
+      "Período entre años con cartera global conservada",
+      "Menú colapsable",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 74,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "regresion-1366x768-claro-zoom1.5",
+    "view": "regresion",
+    "dark": false,
+    "zoom": 1.5,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Búsqueda y apertura de ficha",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Guardado del borrador señalado como simulado",
+      "Recuperación del borrador en sesión",
+      "Selección parcial recuperada con el borrador",
+      "Cerrar la confirmación devuelve el foco a Revisar pedido",
+      "Confirmación abre ficha",
+      "Abono con miles y centavos colombianos",
+      "Movimiento visible desde la ficha",
+      "Entrega bloquea edición y permite cobrar saldo",
+      "Volver desde cancelación conserva el pedido activo",
+      "Cancelación muestra devolución y estado financiero",
+      "Unidades incompatibles visibles en la fila",
+      "No se confirma una receta incompatible",
+      "Edición de receta de demostración",
+      "Excepción por producto",
+      "Retorno al costo universal",
+      "Informe de caja con salidas",
+      "Cartera global etiquetada",
+      "Restauración señalizada como vista previa",
+      "Estado de la copia simulada",
+      "Reemplazo exige confirmación",
+      "Campo obligatorio inválido impide confirmar",
+      "Error accesible por falta de líneas",
+      "Período entre años con cartera global conservada",
+      "Menú colapsable",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 74,
+      "minimo": 5.18
+    },
+    "ok": true
+  },
+  {
+    "caso": "regresion-1366x768-oscuro",
+    "view": "regresion",
+    "dark": true,
+    "zoom": 1,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Búsqueda y apertura de ficha",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Guardado del borrador señalado como simulado",
+      "Recuperación del borrador en sesión",
+      "Selección parcial recuperada con el borrador",
+      "Cerrar la confirmación devuelve el foco a Revisar pedido",
+      "Confirmación abre ficha",
+      "Abono con miles y centavos colombianos",
+      "Movimiento visible desde la ficha",
+      "Entrega bloquea edición y permite cobrar saldo",
+      "Volver desde cancelación conserva el pedido activo",
+      "Cancelación muestra devolución y estado financiero",
+      "Unidades incompatibles visibles en la fila",
+      "No se confirma una receta incompatible",
+      "Edición de receta de demostración",
+      "Excepción por producto",
+      "Retorno al costo universal",
+      "Informe de caja con salidas",
+      "Cartera global etiquetada",
+      "Restauración señalizada como vista previa",
+      "Estado de la copia simulada",
+      "Reemplazo exige confirmación",
+      "Campo obligatorio inválido impide confirmar",
+      "Error accesible por falta de líneas",
+      "Período entre años con cartera global conservada",
+      "Menú colapsable",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 74,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "regresion-1366x768-oscuro-zoom1.25",
+    "view": "regresion",
+    "dark": true,
+    "zoom": 1.25,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Búsqueda y apertura de ficha",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Guardado del borrador señalado como simulado",
+      "Recuperación del borrador en sesión",
+      "Selección parcial recuperada con el borrador",
+      "Cerrar la confirmación devuelve el foco a Revisar pedido",
+      "Confirmación abre ficha",
+      "Abono con miles y centavos colombianos",
+      "Movimiento visible desde la ficha",
+      "Entrega bloquea edición y permite cobrar saldo",
+      "Volver desde cancelación conserva el pedido activo",
+      "Cancelación muestra devolución y estado financiero",
+      "Unidades incompatibles visibles en la fila",
+      "No se confirma una receta incompatible",
+      "Edición de receta de demostración",
+      "Excepción por producto",
+      "Retorno al costo universal",
+      "Informe de caja con salidas",
+      "Cartera global etiquetada",
+      "Restauración señalizada como vista previa",
+      "Estado de la copia simulada",
+      "Reemplazo exige confirmación",
+      "Campo obligatorio inválido impide confirmar",
+      "Error accesible por falta de líneas",
+      "Período entre años con cartera global conservada",
+      "Menú colapsable",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 74,
+      "minimo": 5.69
+    },
+    "ok": true
+  },
+  {
+    "caso": "regresion-1366x768-oscuro-zoom1.5",
+    "view": "regresion",
+    "dark": true,
+    "zoom": 1.5,
+    "assertions": [
+      "Asistente inicial visible",
+      "Retroceso conserva el nombre",
+      "Asistente abre Inicio",
+      "Rango inclusivo por fecha programada",
+      "Saldo en orden descendente",
+      "Búsqueda y apertura de ficha",
+      "Escritura continua conserva nodo y foco",
+      "Selección con Enter: Chocolate",
+      "Pedido mixto con topping y dos líneas",
+      "Guardado del borrador señalado como simulado",
+      "Recuperación del borrador en sesión",
+      "Selección parcial recuperada con el borrador",
+      "Cerrar la confirmación devuelve el foco a Revisar pedido",
+      "Confirmación abre ficha",
+      "Abono con miles y centavos colombianos",
+      "Movimiento visible desde la ficha",
+      "Entrega bloquea edición y permite cobrar saldo",
+      "Volver desde cancelación conserva el pedido activo",
+      "Cancelación muestra devolución y estado financiero",
+      "Unidades incompatibles visibles en la fila",
+      "No se confirma una receta incompatible",
+      "Edición de receta de demostración",
+      "Excepción por producto",
+      "Retorno al costo universal",
+      "Informe de caja con salidas",
+      "Cartera global etiquetada",
+      "Restauración señalizada como vista previa",
+      "Estado de la copia simulada",
+      "Reemplazo exige confirmación",
+      "Campo obligatorio inválido impide confirmar",
+      "Error accesible por falta de líneas",
+      "Período entre años con cartera global conservada",
+      "Menú colapsable",
+      "Terminología de repostería",
+      "Sin desbordamiento horizontal general",
+      "Tema solicitado activo"
+    ],
+    "contraste": {
+      "elementos": 74,
+      "minimo": 5.69
+    },
+    "ok": true
+  }
+]

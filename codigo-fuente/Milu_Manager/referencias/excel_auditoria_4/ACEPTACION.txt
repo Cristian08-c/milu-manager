@@ -1,0 +1,168 @@
+LA MAGIA DE MILÚ
+Pruebas de aceptación en Microsoft Excel
+
+Estado inicial de estos casos para VBA: pendientes de ejecución.
+Use una copia del XLSM integrado. Elimine la copia al terminar.
+
+01  Crear una variante con 25.000 de materia prima, 10.000 de mano de obra y
+    5.000 de indirectos. Esperar costo 40.000 y precio 54.000 al 35 %.
+02  Configurar costo universal de Nutella positivo y una excepción de 10.000 para ese producto. Crear una línea. Esperar costo
+    50.000, precio 67.500 y utilidad 17.500.
+03  Configurar universales positivos; excepciones Nutella a 5.000 y Fresas a 3.000. Elegir ambos. Esperar costo
+    48.000 y precio 64.800. Cambiar a precio base manual de 55.000 y Nutella
+    a 10.000. Esperar 68.500 al elegir solo Nutella.
+04  Dejar toppings vacíos con el precio manual retirado. Esperar 54.000.
+05  Configurar un costo universal positivo y excepciones a 5.000 para Ponqué y a 900 para Cupcake. Seleccionar
+    cada producto y revisar que el histórico guarde el costo correspondiente.
+06  Guardar 2 ponqués a 67.500 y 12 cupcakes a 5.400. Esperar un encabezado y
+    dos líneas por 199.800. Quitar cualquier línea de un borrador por número.
+07  Guardar un pedido de 150.000 con 50.000 de anticipo y abonos de 30.000 y
+    70.000 mediante distintos métodos. Esperar saldo cero y tres movimientos.
+    Comprobar rechazo de cero, negativo, excedente y un pago tras saldar.
+08  Marcar En preparación. El pedido continúa Pagado financieramente.
+09  Intentar usar un sabor inexistente, un topping bloqueado para el producto y
+    un topping sin costo universal. Intentar una variante duplicada. Esperar rechazo.
+10  Cambiar costo, precio manual, recargo y costo de topping. Comparar los
+    importes persistidos en pedidos anteriores y nuevos.
+11  Ordenar y filtrar una copia de las tablas con el desarrollador. Revisar
+    identificadores y referencias de líneas, pagos y toppings.
+12  Comprobar incremento de cobros con anticipo y ventas en cero. Marcar como
+    Entregado y repetir esa acción. Comparar una venta por línea, fecha real
+    permanente, utilidad y gráficos. Cambiar el período y revisar fechas.
+13  Ampliar productos, sabores, métodos, toppings y compatibilidades. Registrar
+    un pedido y un pago nuevo. Verificar listas e informes actualizados.
+14  Intentar modificar una fórmula y un histórico sin desproteger. Verificar
+    que los botones de registro guardan mientras la hoja está protegida.
+15  Abrir el maestro limpio, revisar indicadores y navegar por los formularios
+    desde el Dashboard. Comprobar listas, celdas protegidas y ausencia de errores.
+16  En una copia, provocar un error controlado tras crear el encabezado de un
+    pedido y antes de confirmar, colocando temporalmente Fallar "Prueba"
+    después de Escribir r en GuardarPedido. Ejecutar desde el botón y revisar
+    que no quedan filas incompletas. Retirar el cambio en la copia de prueba.
+17  Cerrar Excel y reabrir el XLSM. Verificar que el pedido registrado no queda
+    de nuevo como borrador, que los botones operan y que se mantiene el historial.
+
+18  Cancelar pedido sin abonos. Confirmar que permanece en historial, saldo 0,
+    estado operativo Cancelado, estado financiero vacío, sin devolución ficticia,
+    sin venta, costo reconocido ni utilidad.
+19  Cancelar pedido de 150.000 (costo 100.000) con pagos de 50.000 y 30.000.
+    Confirmar devolución real; esperar dos movimientos negativos, neto 0,
+    saldo 0, costo y utilidad de informe 0. Históricos originales intactos.
+20  Cancelar un pedido completamente pagado antes de entregar. Esperar
+    devolución total y mismas exclusiones; no admite abonos ni reactivación.
+21  Pulsar No en confirmación, comprobar que no cambia ninguna fila. Repetir
+    cancelación guardada: ningún movimiento adicional. Intentar abonar con ID
+    escrito a mano: rechazo. Intentar cancelar una entrega: rechazo (regla aprobada).
+22  En copia, simular pago de 80.000 en mes A y devolución en mes B (ajustar
+    fechas como desarrollador). Caja neta A +80.000, B -80.000; acumulado 0.
+    Verificar gráfico de métodos con importes negativos y estado Cancelado.
+23  Forzar error después de RegistrarDevolucion y antes de ConfirmarCambio.
+    Comprobar que se revierten filas negativas, estado y vistas. Reabrir copia.
+24  Manual base 60.000; base costo 40.000; toppings 10.000 y 5.000 al 35 %.
+    Esperar precio 80.250, costo 55.000, utilidad 25.250. Cambiar recargo y
+    catálogo; confirmar que pedido previo conserva importes.
+25  Entregar pedido de 150.000 costo 100.000 y abono 60.000: venta 150.000,
+    utilidad 50.000 y saldo 90.000 por fecha real; cobros 60.000 por fecha pago.
+    Revisar que no se dupliquen ventas y que se permitan pagos posteriores.
+
+
+26  Configurar Arequipe universal 2.000, sin excepciones. Ponqué, Cupcake y
+    Donita (crear catálogo/variante si falta) deben ofrecerlo. Costo de topping
+    2.000; precio adicional al 35 % = 2.700. No crear filas de compatibilidad.
+27  Ponqué excepción 10.000; Donita 800; Cupcake sin excepción. Esperar costos
+    10.000, 800 y 2.000; precios adicionales 13.500, 1.080 y 2.700. Guardar
+    pedidos y comprobar costos históricos por línea y por topping.
+28  Cambiar universal a 3.000. Excepciones conservan 10.000 y 800, Cupcake usa
+    3.000. Cargar excepción Ponqué, limpiar costo especial y guardar con Sí:
+    costo efectivo 3.000. Reabrir combinación: especial vacío. Históricos intactos.
+29  Configurar combinación con Disponible=No y costo especial vacío. No aparece
+    en lista y si se escribe a mano se rechaza. Rehabilitar con Sí y vacío:
+    vuelve a usar universal. Desactivar topping globalmente: ningún producto
+    lo ofrece, incluso con excepción positiva.
+30  Intentar guardar universal vacío, 0, negativo, texto o 0,001 (redondea a 0).
+    Intentar excepción 0, negativa o texto. Rechazo sin cambios persistidos.
+    Excepción vacía solo hereda; nunca equivale a cero. Maestro inicial sin
+    costos: los toppings no configurados no aparecen como seleccionables.
+31  Entregar un pedido de Torta especial, renombrar el producto en catálogo.
+    Los gráficos de unidades y ventas conservan Torta especial para venta
+    anterior. Una nueva venta usa el nuevo nombre. No alterar líneas históricas.
+32  Mismo mes programado: pedido pendiente, en preparación, listo, entregado
+    y cancelado. Solo entregado con fecha real tiene utilidad en resumen.
+    Detalle mensual distingue Estimada/Realizada/No aplica. Dashboard conserva
+    utilidad por fecha real. Entrega real en mes distinto: resumen programado
+    puede mostrar utilidad realizada, Dashboard la reconoce en mes real.
+33  Introducir cliente y fecha sin guardar, o añadir una línea o topping.
+    Cerrar: aviso, No mantiene borrador y libro abierto. Sí permite cerrar;
+    al reabrir el formulario queda limpio, sin pedidos ficticios.
+34  Repetir aviso con ingrediente, abono, cambio de estado, edición de catálogo,
+    costo especial y configuración. Verificar que abrir, cargar un registro,
+    buscar, consultar o seleccionar únicamente una combinación sin editar no
+    provoque pérdida de una operación confirmada. Probar cierre tras un guardado
+    exitoso y tras pulsar Limpiar: no debe haber aviso si no queda otro borrador.
+35  Provocar error tras crear/modificar universal o excepción y antes de
+    ConfirmarCambio. Comprobar que se revierten costos, filas y listas; el
+    formulario conserva los cambios para corregir o descartar. Retirar error.
+36  Configurar dos toppings con mezcla de universal/especial. Precio manual base
+    60.000, costo base 40.000, toppings efectivos 10.000 y 5.000, recargo 35 %.
+    Precio 80.250, costo 55.000, utilidad 25.250. Cambiar universales y excepciones;
+    comprobar que la venta histórica y el costo de cada topping no cambian.
+
+
+37  Error POSTERIOR al guardado: en copia, insertar Fallar "Prueba limpieza"
+    inmediatamente después de ConfirmarCambio en GuardarPedido. Ejecutar desde
+    botón. Debe decir GUARDADO CONFIRMADO con ID y bloquear nuevas operaciones;
+    no debe revertir ni repetir. Cerrar SIN guardar, retirar inyección en copia,
+    reabrir y comprobar exactamente un encabezado, sus líneas y anticipo.
+38  Repetir 37 en GuardarVariante, GuardarAbono, GuardarCatalogo, GuardarCompat,
+    GuardarEstado y GuardarConfiguracion. Comprobar persistencia de cada cambio,
+    mensaje inequívoco y bloqueo de botones tras el fallo posterior.
+39  En copia, inyectar Fallar "Prueba restauración" dentro de RestaurarEntrada
+    antes de obj.Delete; provocar además fallo preconfirmación del caso 16
+    cuando se haya añadido una fila real (no solo reutilizado fila vacía).
+    Debe conservar diario, indicar recuperación no garantizada y bloquear nuevas
+    operaciones y guardado manual. No repetir reversión automáticamente. Cerrar
+    sin guardar; reabrir y comprobar archivo previo. Retirar inyecciones.
+40  Inyectar Fallar "Prueba informes" en PasoRecuperacion, caso Informes, y
+    provocar fallo antes de ConfirmarCambio. Debe distinguir restauración de
+    datos e informes no reconstruidos, conservar diario y bloquear guardado.
+    Repetir para Listas y Proteger. No dar por restaurada la operación completa.
+41  Abrir F Abono, buscar pedido y seleccionarlo sin introducir importe ni
+    método. Consultar historial. Cerrar sin otros borradores: no aviso de
+    borradores. Repetir con importe o método editado: sí debe avisar.
+42  F Pedido: seleccionar producto, variante y consultar precio sin introducir
+    cliente, cantidad, anticipo ni añadir topping/línea. Cerrar: no aviso.
+    Introducir cantidad, cliente o añadir topping/línea: sí aviso. Limpiar:
+    no aviso. F Costos: seleccionar variante, cargarla sin editar, cerrar sin
+    aviso; modificar precio o añadir ingrediente, cerrar con aviso.
+43  F Catalogos: seleccionar tipo y registro y cargar; F Compat: seleccionar
+    combinación y cargar excepción. Sin cambios, no aviso. Modificar nombre,
+    costo o disponibilidad: aviso. Restablecer exactamente valores cargados:
+    no aviso. F Config: modificar y restablecer valor, mismo criterio.
+44  Registrar pedido con anticipo, cerrar y reabrir; confirmar que no queda
+    borrador ni duplicación. Registrar abono posterior y repetir. Verificar
+    conteos, IDs y saldo. Repetir cierre con No en aviso: borrador intacto.
+45  Cancelar con varios abonos y provocar error antes de ConfirmarCambio,
+    después de RegistrarDevolucion. Esperar restauración verificada de filas y
+    valores, informes/listas reconstruidos, estado original y ningún movimiento
+    negativo persistido. Recordar que la devolución bancaria real no se revierte.
+46  Simular error en la línea de guardado (insertar Fallar después de marcar
+    guardadoIntentado y antes de ThisWorkbook.Save). Esperar mensaje de estado
+    en disco no comprobado, diario retenido, bloqueo de operaciones y guardado.
+    Cerrar sin guardar, retirar inyección y revisar copia anterior. Este caso
+    simula el manejo conservador, no una falla real del sistema de archivos.
+47  Ejecutar rollback con una fila reutilizada inicialmente vacía y otra recién
+    añadida; comprobar fórmulas, valores, vacíos, textos y número de filas, con
+    tabla filtrada y sin filtro. Confirmar que el error original permanece en el
+    mensaje. Probar también un error de validación sin transacción: no bloqueo.
+
+Todas las inyecciones se hacen exclusivamente sobre copias de pruebas; nunca
+sobre el maestro. Registrar resultados reales, retirar cambios y recompilar.
+
+
+NAVEGACIÓN (CASOS 48–53, pendientes de ejecución en Excel)
+48. Abrir XLSX sin VBA: Inicio activo, pestañas ocultas, seis módulos y enlaces a sus destinos; regresar desde cada uno.
+49. Instalar VBA en XLSM y reabrir: Inicio activo, pestañas ocultas y acciones existentes funcionales.
+50. Desde Inicio navegar a cada formulario, registrar o consultar según pruebas 01–47 y volver sin perder borradores ni crear registros adicionales.
+51. Verificar Dashboard, cinco gráficos, selección de período y acceso de retorno.
+52. Ejecutar MostrarPestanasMilu: se muestran pestañas operativas; las seis hojas internas conservan visibilidad original. IrInicioMilu vuelve a ocultar pestañas.
+53. Abrir simultáneamente otro libro de Excel: sus pestañas no deben cambiar. Guardar y reabrir Milú: comprobar Inicio y advertencias de borrador y bloqueo.

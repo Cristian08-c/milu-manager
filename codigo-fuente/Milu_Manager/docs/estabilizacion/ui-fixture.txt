@@ -1,0 +1,30 @@
+{
+  "resultados": [
+    "antes-productos-oscuro",
+    "antes-ajustes-oscuro",
+    "inicio-oscuro-1366",
+    "productos-oscuro-1366",
+    "receta-oscuro-1366",
+    "payload receta existente",
+    "toppings-oscuro-1366",
+    "ajustes-oscuro-1366",
+    "ajustes-claro-1366",
+    "finanzas-claro-1366",
+    "pedidos-claro-1366",
+    "ficha-claro-1366",
+    "nueva-variante-claro-1366",
+    "payload creación producto",
+    "payload creación variante",
+    "inicio-claro-1366",
+    "productos-claro-1920",
+    "ajustes-claro-1920",
+    "inicio-claro-1920",
+    "productos-claro-830",
+    "ajustes-claro-830",
+    "inicio-claro-830",
+    "asistente-claro-1366",
+    "asistente de cuatro pasos y payload de preferencias"
+  ],
+  "errores_js": [],
+  "peticiones": 34
+}
