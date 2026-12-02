@@ -79,7 +79,7 @@ La documentación de mantenimiento de la versión 1.0.0 registra **136 pruebas d
 Proyecto de desarrollo de software orientado a una necesidad empresarial real.
 
 - **Desarrollador principal:** [Cristian08-c](https://github.com/Cristian08-c).
-- **Colaborador:** Juank.
+- **Colaborador:** [Juan (JuanK07100)](https://github.com/JuanK07100).
 
 ## Alcance de este repositorio
 
